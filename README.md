@@ -152,4 +152,4 @@ Questions? [Open an issue](../../issues) or check our
 
 ---
 
-Last updated: 2026-12-24 00:45:10 UTC
+Last updated: 2026-12-25 00:45:34 UTC
