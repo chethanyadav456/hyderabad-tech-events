@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-30T03:27:31Z`
+Last successful synchronization: `2026-12-30T04:15:16Z`
 
 Tracking **33** upcoming events, including **3** hackathons. Times are shown in IST.
 
@@ -220,4 +220,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-30 03:27:31 UTC
+Last updated: 2026-12-30 04:15:16 UTC
