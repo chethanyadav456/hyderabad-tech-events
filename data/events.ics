@@ -130,6 +130,30 @@ LOCATION:Knowledge City\, Knowledge City\, Ilabs Hyderabad Technology Centr
 URL:https://luma.com/cd2em6ze
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_689d14a126ba77e18406@hyderabad-tech-events
+DTSTAMP:20261230T032833Z
+DTSTART:20270105T043000Z
+DTEND:20270105T073000Z
+SUMMARY:AWS Student Builder Group Induction 2027 | Getting Started with AWS
+  Amplify
+DESCRIPTION:Join us for the AWS Student Builder Group VJIT Induction 2027 a
+ s we kick off a new year of learning\, building\, and connecting!Get to kn
+ ow our community\, meet the new team\, explore our upcoming initiatives\, 
+ and discover how you can be a part of our journey.The event will also feat
+ ure Getting Started with AWS Amplify\, a beginner-friendly technical sessi
+ on introducing you to building and deploying web applications using AWS.Wh
+ ether you're new to cloud computing or already exploring AWS\, this is a g
+ reat opportunity to learn\, connect\, and grow together.📅 Date - 5th Ja
+ nuary 2027🕙 Time - 10:00 AM to 1:00 PM📍 Venue - E-Block Auditorium\,
+  Vidya Jyothi Institute of Technology (VJIT)Learn. Build. Connect. 🧡 ht
+ tps://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/31
+ 8014123
+LOCATION:Vidya Jyothi Institute of Technology\, Gate\, Chilkur\, Balaji Roa
+ d\, Himayat Sagar Rd\, Aziznagar\, Hyderabad\, Telangana 500075\, India
+URL:https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/even
+ ts/318014123
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_f09db7ad0251cdbbb238@hyderabad-tech-events
 DTSTAMP:20261228T220247Z
 DTSTART:20270105T043000Z

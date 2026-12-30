@@ -19,9 +19,9 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-30T01:26:40Z`
+Last successful synchronization: `2026-12-30T03:27:31Z`
 
-Tracking **32** upcoming events, including **3** hackathons. Times are shown in IST.
+Tracking **33** upcoming events, including **3** hackathons. Times are shown in IST.
 
 ### Today's Events
 
@@ -39,6 +39,7 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 | 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 | 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
 
 ### Upcoming Hackathons
@@ -58,6 +59,7 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 | 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 | 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
 | 06 Jan 2027, 10:00 AM - 5:30 PM IST | [ISGBB Demo Day](https://luma.com/59vsr5fm) | Startup/Networking | College of Engineering Osmania University | **Free** | Luma | [Register](https://luma.com/59vsr5fm) |
 | 06 Jan 2027, 5:00 PM - 8:00 PM IST | [The Leadership Table: AI, Tech &amp; Talent](https://luma.com/skmmelnz) | AI/ML | HITEC City | **Free** | Luma | [Register](https://luma.com/skmmelnz) |
@@ -88,7 +90,7 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (8), **Eventbrite** (4), **Unstop** (2).
+Events are aggregated from **Meetup** (20), **Luma** (8), **Eventbrite** (4), **Unstop** (2).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -218,4 +220,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-30 01:26:40 UTC
+Last updated: 2026-12-30 03:27:31 UTC

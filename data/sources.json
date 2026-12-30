@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T01:27:59Z",
+  "generated_at": "2026-12-30T03:28:57Z",
   "metrics": {
-    "generated_at": "2026-12-30T01:26:40Z",
-    "events_before": 33,
-    "events_after": 32,
+    "generated_at": "2026-12-30T03:27:31Z",
+    "events_before": 32,
+    "events_after": 33,
     "archive_count": 37,
-    "raw_events": 338,
-    "accepted_events": 35,
-    "deduplicated_events": 31,
+    "raw_events": 354,
+    "accepted_events": 37,
+    "deduplicated_events": 33,
     "duplicates_removed": 4,
-    "new_events": 0,
+    "new_events": 1,
     "updated_events": 0,
     "events_archived": 0,
-    "stale_filtered_out": 1,
+    "stale_filtered_out": 0,
     "rejected_events": {
-      "no technology or startup keyword match": 44,
+      "no technology or startup keyword match": 59,
       "excluded keyword: marathon": 1,
-      "outside Hyderabad metropolitan area": 54,
+      "outside Hyderabad metropolitan area": 56,
       "online event without Hyderabad community connection": 140,
       "expired": 63,
       "excluded keyword: albert's list": 1,
@@ -25,18 +25,20 @@
       "excluded keyword: age group": 10,
       "excluded keyword: literary": 24,
       "excluded keyword: live demo": 2,
-      "excluded keyword: quality thought": 3,
-      "excluded keyword: cad center hyderabad": 1,
-      "excluded keyword: entrance test": 1,
-      "excluded keyword: training in hyderabad": 1,
-      "excluded keyword: water industry": 1,
+      "excluded keyword: training in hyderabad": 2,
       "excluded keyword: free demo": 2,
-      "excluded keyword: construction exhibition": 1
+      "excluded keyword: construction exhibition": 1,
+      "excluded keyword: water industry": 1,
+      "excluded keyword: quality thought": 3,
+      "excluded keyword: entrance test": 1,
+      "excluded keyword: study abroad": 1,
+      "excluded keyword: cad center hyderabad": 1,
+      "excluded keyword: medical coding": 1
     },
     "successful_sources": 16,
     "failed_sources": 0,
     "failed_requests": 0,
-    "successful_requests": 171,
+    "successful_requests": 186,
     "validation_errors": [],
     "quarantined_events": 0
   },
@@ -56,7 +58,7 @@
       "events_discovered": 19,
       "events_returned": 19,
       "errors": [],
-      "duration_seconds": 17.911,
+      "duration_seconds": 17.714,
       "details": {
         "discovered_calendar_ids": [
           "cal-63UOFcweB97l2gc",
@@ -75,10 +77,10 @@
     {
       "source": "meetup",
       "ok": true,
-      "events_discovered": 108,
-      "events_returned": 108,
+      "events_discovered": 110,
+      "events_returned": 110,
       "errors": [],
-      "duration_seconds": 66.127,
+      "duration_seconds": 62.596,
       "details": {
         "topic_errors": [],
         "group_errors": [],
@@ -87,6 +89,7 @@
           "aws-sbg-at-geethanjali-college-of-engineering-and-technology",
           "aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus",
           "aws-sbg-at-sreenidhi-institute-of-science-and-technology",
+          "aws-sbg-at-vidya-jyothi-institute-of-technology",
           "aws-user-group-hyderabad",
           "devday_hyderabad",
           "ecommgigs",
@@ -120,21 +123,29 @@
           "nutanix-user-group-india",
           "primewise-founders-club-hyderabad",
           "startup-founder-growth-circle",
-          "swechafsmi"
+          "swechafsmi",
+          "aws-sbg-at-vidya-jyothi-institute-of-technology"
         ],
         "detail_fetch_failures": [],
         "detail_fetches": 40,
-        "detail_candidates": 108
+        "detail_candidates": 110
       }
     },
     {
       "source": "eventbrite",
       "ok": true,
-      "events_discovered": 22,
-      "events_returned": 22,
+      "events_discovered": 36,
+      "events_returned": 36,
       "errors": [],
-      "duration_seconds": 22.721,
-      "details": {}
+      "duration_seconds": 28.874,
+      "details": {
+        "listing_errors": [],
+        "fallback_used": false,
+        "detail_fetch_failures": [
+          "https://eventbrite.com/e/agriculture-farm-management-water-energy-management-tickets-68605333399"
+        ],
+        "listing_fallback_events": 1
+      }
     },
     {
       "source": "unstop",
@@ -142,7 +153,7 @@
       "events_discovered": 2,
       "events_returned": 2,
       "errors": [],
-      "duration_seconds": 5.204,
+      "duration_seconds": 9.691,
       "details": {}
     },
     {
@@ -151,7 +162,7 @@
       "events_discovered": 41,
       "events_returned": 41,
       "errors": [],
-      "duration_seconds": 1.776,
+      "duration_seconds": 2.241,
       "details": {}
     },
     {
@@ -160,7 +171,7 @@
       "events_discovered": 48,
       "events_returned": 48,
       "errors": [],
-      "duration_seconds": 1.562,
+      "duration_seconds": 1.385,
       "details": {
         "feed_errors": []
       }
@@ -171,7 +182,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 1.045,
+      "duration_seconds": 2.028,
       "details": {}
     },
     {
@@ -180,7 +191,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 0.132,
+      "duration_seconds": 0.812,
       "details": {}
     },
     {
@@ -189,7 +200,7 @@
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "duration_seconds": 0.108,
+      "duration_seconds": 0.091,
       "details": {}
     },
     {
@@ -198,7 +209,7 @@
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "duration_seconds": 1.907,
+      "duration_seconds": 2.485,
       "details": {}
     },
     {
@@ -207,7 +218,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.762,
       "details": {}
     },
     {
@@ -216,7 +227,7 @@
       "events_discovered": 12,
       "events_returned": 12,
       "errors": [],
-      "duration_seconds": 17.385,
+      "duration_seconds": 20.729,
       "details": {}
     },
     {
@@ -225,7 +236,7 @@
       "events_discovered": 4,
       "events_returned": 4,
       "errors": [],
-      "duration_seconds": 6.181,
+      "duration_seconds": 7.775,
       "details": {}
     },
     {
@@ -234,7 +245,7 @@
       "events_discovered": 80,
       "events_returned": 80,
       "errors": [],
-      "duration_seconds": 7.219,
+      "duration_seconds": 7.114,
       "details": {}
     },
     {
@@ -249,25 +260,25 @@
   ],
   "persistent_source_state": {
     "manual": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "luma": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 19,
       "events_returned": 19,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -286,13 +297,13 @@
       }
     },
     "meetup": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
-      "events_discovered": 108,
-      "events_returned": 108,
+      "events_discovered": 110,
+      "events_returned": 110,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -303,6 +314,7 @@
           "aws-sbg-at-geethanjali-college-of-engineering-and-technology",
           "aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus",
           "aws-sbg-at-sreenidhi-institute-of-science-and-technology",
+          "aws-sbg-at-vidya-jyothi-institute-of-technology",
           "aws-user-group-hyderabad",
           "devday_hyderabad",
           "ecommgigs",
@@ -336,57 +348,65 @@
           "nutanix-user-group-india",
           "primewise-founders-club-hyderabad",
           "startup-founder-growth-circle",
-          "swechafsmi"
+          "swechafsmi",
+          "aws-sbg-at-vidya-jyothi-institute-of-technology"
         ],
         "detail_fetch_failures": [],
         "detail_fetches": 40,
-        "detail_candidates": 108
+        "detail_candidates": 110
       }
     },
     "eventbrite": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
-      "events_discovered": 22,
-      "events_returned": 22,
+      "events_discovered": 36,
+      "events_returned": 36,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
-      "details": {}
+      "details": {
+        "listing_errors": [],
+        "fallback_used": false,
+        "detail_fetch_failures": [
+          "https://eventbrite.com/e/agriculture-farm-management-water-energy-management-tickets-68605333399"
+        ],
+        "listing_fallback_events": 1
+      }
     },
     "unstop": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 2,
       "events_returned": 2,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "devfolio": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 41,
       "events_returned": 41,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "hackerearth": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 48,
       "events_returned": 48,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -394,109 +414,109 @@
       }
     },
     "gdg_hyderabad": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "aws_user_group": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "thub": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "hysea": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "tie_hyderabad": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "cie_iiit": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 12,
       "events_returned": 12,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "feeds": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 22,
+      "success_count": 23,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "microsoft_reactor": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 80,
       "events_returned": 80,
       "errors": [],
-      "success_count": 17,
+      "success_count": 18,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "iiit_hyderabad": {
-      "last_run_at": "2026-12-30T01:26:40Z",
-      "last_success_at": "2026-12-30T01:26:40Z",
+      "last_run_at": "2026-12-30T03:27:31Z",
+      "last_success_at": "2026-12-30T03:27:31Z",
       "last_status": "ok",
       "events_discovered": 4,
       "events_returned": 4,
       "errors": [],
-      "success_count": 4,
+      "success_count": 5,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
