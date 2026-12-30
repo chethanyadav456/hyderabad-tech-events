@@ -150,6 +150,9 @@ sources:
     pages:
       - https://www.eventbrite.com/d/india--hyderabad/tech-events/
       - https://www.eventbrite.com/d/india--hyderabad/technology/
+    fallback_pages:
+      - https://www.eventbrite.com/d/india--hyderabad/upcoming/
+      - https://www.eventbrite.com/ttd/india--hyderabad/
     max_pages: 2
   unstop:
     enabled: true

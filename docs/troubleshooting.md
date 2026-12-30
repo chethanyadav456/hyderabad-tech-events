@@ -68,6 +68,10 @@ Inspect these fields in the normalized record:
 
 Some platforms incorrectly geocode venues. Structured venue city evidence is more reliable than fallback coordinates. Add a precise exclusion only when the event is genuinely irrelevant, not merely because one source has bad metadata.
 
+## Eventbrite returns HTTP 405 in GitHub Actions
+
+Eventbrite can vary responses by edge location or runner network. The adapter first tries the configured technology listings, then public Hyderabad upcoming-events and things-to-do pages. If detail pages are unavailable, it uses only the facts embedded in the public listing row and leaves unknown price or organizer fields empty. Persistent stored data is not deleted merely because Eventbrite fails.
+
 ## A valid Hyderabad event is missing
 
 Check the filter rejection counts in the aggregate summary. Common causes are:

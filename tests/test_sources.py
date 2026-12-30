@@ -586,3 +586,61 @@ def test_iiit_multiday_explicit_range_is_date_precision():
     assert start == "2027-12-07"
     assert end == "2027-12-11"
     assert precision == "date"
+
+
+def eventbrite_react_listing(row: dict) -> str:
+    payload = {"mutations": [], "queries": [{"state": {"data": {"data": {"events": {"results": [row]}}}}}]}
+    return "<script>window.__REACT_QUERY_STATE__ = " + json.dumps(payload) + "\n</script>"
+
+
+def test_eventbrite_embedded_search_rows_support_fallback_when_detail_unavailable():
+    url = "https://www.eventbrite.com/e/embedded-python-hyderabad-tickets-987654"
+    row = {
+        "id": "987654",
+        "eventbrite_event_id": "987654",
+        "name": "Embedded Python Hyderabad",
+        "summary": "Python programming event in Hyderabad",
+        "start_date": "2027-02-10",
+        "end_date": "2027-02-10",
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "timezone": "Asia/Kolkata",
+        "url": url,
+        "is_online_event": False,
+        "tags": [{"display_name": "Technology"}],
+        "primary_venue": {
+            "name": "T-Hub",
+            "address": {
+                "address_1": "HITEC City",
+                "city": "Hyderabad",
+                "region": "TS",
+                "country": "IN",
+                "latitude": "17.44",
+                "longitude": "78.38",
+            },
+        },
+    }
+    canonical = "https://eventbrite.com/e/embedded-python-hyderabad-tickets-987654"
+    http = FakeHttp({
+        "GET https://www.eventbrite.com/d/india--hyderabad/tech-events/": (405, "method not allowed"),
+        "GET https://www.eventbrite.com/d/india--hyderabad/upcoming/": eventbrite_react_listing(row),
+        "GET " + canonical: (405, "method not allowed"),
+    })
+    source = EventbriteSource({
+        "pages": ["https://www.eventbrite.com/d/india--hyderabad/tech-events/"],
+        "fallback_pages": ["https://www.eventbrite.com/d/india--hyderabad/upcoming/"],
+        "max_pages": 1,
+    }, http)
+    events = source.fetch()
+    assert len(events) == 1
+    event = events[0]
+    assert event["title"] == "Embedded Python Hyderabad"
+    assert event["source_event_id"] == "987654"
+    assert event["start_at"] == "2027-02-10T18:30:00+05:30"
+    assert event["end_at"] == "2027-02-10T20:00:00+05:30"
+    assert event["venue"] == "T-Hub"
+    assert event["organizer"] is None
+    assert event["price_status"] == "unknown"
+    result = source.collect()
+    assert result.health.details["fallback_used"] is True
+    assert result.health.details["listing_fallback_events"] == 1

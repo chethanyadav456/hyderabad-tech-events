@@ -60,6 +60,75 @@ def schema_events(document: str) -> list[dict[str, Any]]:
     return events
 
 
+def embedded_window_json(document: str, name: str) -> dict[str, Any] | None:
+    """Parse a JSON object assigned to a window variable in a script block."""
+    marker = f"window.{name}"
+    index = document.find(marker)
+    if index < 0:
+        return None
+    start = document.find("=", index + len(marker)) + 1
+    if start <= 0:
+        return None
+    while start < len(document) and document[start].isspace():
+        start += 1
+    try:
+        value, _end = json.JSONDecoder().raw_decode(document, start)
+    except (json.JSONDecodeError, ValueError):
+        return None
+    return value if isinstance(value, dict) else None
+
+
+def eventbrite_search_rows(document: str) -> list[dict[str, Any]]:
+    """Extract public destination-search rows embedded in Eventbrite HTML."""
+    payload = embedded_window_json(document, "__REACT_QUERY_STATE__")
+    if not payload:
+        return []
+    rows: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for query in payload.get("queries") or []:
+        if not isinstance(query, dict):
+            continue
+        data = ((query.get("state") or {}).get("data") or {})
+        if isinstance(data.get("data"), dict):
+            data = data["data"]
+        events = data.get("events") if isinstance(data, dict) else None
+        if not isinstance(events, dict):
+            continue
+        for row in events.get("results") or []:
+            if not isinstance(row, dict):
+                continue
+            key = str(row.get("eventbrite_event_id") or row.get("id") or row.get("url") or "")
+            if key and key not in seen:
+                seen.add(key)
+                rows.append(row)
+    return rows
+
+
+def eventbrite_datetime(date_value: Any, time_value: Any, timezone_name: Any, *, end_of_day: bool = False) -> str | None:
+    if not isinstance(date_value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_value.strip()):
+        return None
+    try:
+        zone = ZoneInfo(str(timezone_name or "Asia/Kolkata"))
+    except Exception:
+        zone = IST
+    try:
+        date_part = datetime.fromisoformat(date_value.strip()).date()
+    except ValueError:
+        return None
+    hour = 23 if end_of_day else 0
+    minute = 59 if end_of_day else 0
+    second = 59 if end_of_day else 0
+    if not end_of_day and isinstance(time_value, str):
+        match = re.fullmatch(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", time_value.strip())
+        if match:
+            hour = int(match.group(1))
+            minute = int(match.group(2))
+            second = int(match.group(3) or 0)
+    if hour > 23 or minute > 59 or second > 59:
+        return None
+    return datetime.combine(date_part, datetime.min.time(), zone).replace(hour=hour, minute=minute, second=second).isoformat()
+
+
 def parse_ist_datetime(date_text: str, time_text: str | None = None) -> tuple[str | None, str | None, str | None]:
     date_text = re.sub(r"\s+", " ", date_text.replace("\u202f", " ").replace("\u00a0", " ")).strip()
     time_text = re.sub(r"\s+", " ", (time_text or "").replace("\u202f", " ").replace("\u00a0", " ")).strip()
@@ -117,19 +186,66 @@ def stable_id_from_url(url: str) -> str:
 class EventbriteSource(BaseSource):
     name = "eventbrite"
 
-    def event_urls(self) -> list[str]:
-        urls: list[str] = []
-        for page_url in self.config.get("pages") or []:
+    @staticmethod
+    def rows_from_listing(document: str) -> list[tuple[str, dict[str, Any] | None]]:
+        rows: list[tuple[str, dict[str, Any] | None]] = []
+        seen: set[str] = set()
+        for row in eventbrite_search_rows(document):
+            event_url = canonicalize_url(row.get("url"))
+            if event_url and event_url not in seen:
+                seen.add(event_url)
+                rows.append((event_url, row))
+        for event in schema_events(document):
+            event_url = canonicalize_url(event.get("url"))
+            if event_url and event_url not in seen:
+                seen.add(event_url)
+                rows.append((event_url, None))
+        return rows
+
+    def collect_listing_pages(self, page_urls: list[str]) -> tuple[list[tuple[str, dict[str, Any] | None]], list[str], bool]:
+        rows_by_url: dict[str, dict[str, Any] | None] = {}
+        errors: list[str] = []
+        had_success = False
+        for page_url in page_urls:
             for page in range(1, int(self.config.get("max_pages", 1)) + 1):
                 url = page_url if page == 1 else f"{page_url}?page={page}"
-                response = self.http.get(url, headers={"Accept": "text/html"})
+                try:
+                    response = self.http.get(url, headers={"Accept": "text/html"})
+                except Exception as exc:
+                    errors.append(f"{url}: {type(exc).__name__}: {exc}")
+                    break
                 if response.status_code != 200:
-                    raise RuntimeError(f"Eventbrite listing returned HTTP {response.status_code}")
-                for event in schema_events(response.text):
-                    event_url = canonicalize_url(event.get("url"))
-                    if event_url and event_url not in urls:
-                        urls.append(event_url)
-        return urls
+                    errors.append(f"{url}: HTTP {response.status_code}")
+                    break
+                had_success = True
+                for event_url, row in self.rows_from_listing(response.text):
+                    rows_by_url.setdefault(event_url, row)
+        return list(rows_by_url.items()), errors, had_success
+
+    def listing_rows(self) -> list[tuple[str, dict[str, Any] | None]]:
+        primary_pages = [str(url) for url in self.config.get("pages") or []]
+        rows, errors, had_success = self.collect_listing_pages(primary_pages)
+        fallback_used = False
+        if not rows:
+            for fallback_page in [str(url) for url in self.config.get("fallback_pages") or []]:
+                fallback_rows, fallback_errors, fallback_success = self.collect_listing_pages([fallback_page])
+                errors.extend(fallback_errors)
+                had_success = had_success or fallback_success
+                if fallback_rows:
+                    rows = fallback_rows
+                    fallback_used = True
+                    break
+        self._runtime_details = {
+            "listing_errors": errors,
+            "fallback_used": fallback_used,
+            "detail_fetch_failures": [],
+        }
+        if not rows and errors and not had_success:
+            raise RuntimeError("Eventbrite listings unavailable: " + "; ".join(errors[:3]))
+        return rows
+
+    def event_urls(self) -> list[str]:
+        return [url for url, _row in self.listing_rows()]
 
     @staticmethod
     def eventbrite_id(url: str) -> str:
@@ -144,6 +260,66 @@ class EventbriteSource(BaseSource):
             return None
         events = schema_events(response.text)
         return events[0] if events else None
+
+    def normalize_listing_row(self, row: dict[str, Any], url: str) -> dict[str, Any] | None:
+        timezone_name = str(row.get("timezone") or "Asia/Kolkata")
+        date_precision = bool(row.get("hide_start_date")) or not row.get("start_time")
+        start = eventbrite_datetime(row.get("start_date"), None if date_precision else row.get("start_time"), timezone_name)
+        if not start:
+            return None
+        end = None
+        if not row.get("hide_end_date") and row.get("end_time"):
+            end = eventbrite_datetime(row.get("end_date") or row.get("start_date"), row.get("end_time"), timezone_name)
+        elif date_precision and row.get("end_date") and row.get("end_date") != row.get("start_date"):
+            end = eventbrite_datetime(row.get("end_date"), None, timezone_name, end_of_day=True)
+        venue = row.get("primary_venue") if isinstance(row.get("primary_venue"), dict) else {}
+        venue_address = venue.get("address") if isinstance(venue.get("address"), dict) else {}
+        localized_address = clean_text(venue_address.get("localized_address_display"))
+        if localized_address and localized_address.upper().startswith("TBA"):
+            localized_address = None
+        address = localized_address or ", ".join(part for part in (
+            clean_text(venue_address.get("address_1")),
+            clean_text(venue_address.get("city")),
+            clean_text(venue_address.get("region")),
+            clean_text(venue_address.get("country")),
+        ) if part)
+        tags = []
+        for tag in row.get("tags") or []:
+            if isinstance(tag, dict) and tag.get("display_name"):
+                tags.append(str(tag["display_name"]))
+        image = row.get("image") if isinstance(row.get("image"), dict) else {}
+        original = image.get("original") if isinstance(image.get("original"), dict) else {}
+        urgency = row.get("urgency_signals") if isinstance(row.get("urgency_signals"), dict) else {}
+        urgency_text = json.dumps(urgency).lower()
+        registration_status = "sold_out" if "sold out" in urgency_text else "unknown"
+        return build_event(
+            source="eventbrite",
+            source_event_id=str(row.get("eventbrite_event_id") or row.get("id") or self.eventbrite_id(url)),
+            title=str(row.get("name") or ""),
+            start_at=start,
+            end_at=end,
+            timezone=timezone_name,
+            source_url=url,
+            registration_url=url,
+            description=clean_text(row.get("full_description") or row.get("summary")),
+            venue=clean_text(venue.get("name")),
+            address=address or None,
+            event_format="online" if row.get("is_online_event") else "in-person",
+            organizer=None,
+            tags=tags,
+            price_status="unknown",
+            registration_status=registration_status,
+            image_url=original.get("url") or image.get("url"),
+            status="cancelled" if row.get("is_cancelled") else "upcoming",
+            extra={
+                "time_precision": "date" if date_precision else None,
+                "latitude": venue_address.get("latitude"),
+                "longitude": venue_address.get("longitude"),
+                "venue_city": clean_text(venue_address.get("city")),
+                "venue_state": clean_text(venue_address.get("region")),
+                "venue_country": clean_text(venue_address.get("country")),
+            },
+        )
 
     def normalize(self, data: dict[str, Any], url: str) -> dict[str, Any] | None:
         if not parse_datetime(data.get("startDate")):
@@ -253,14 +429,38 @@ class EventbriteSource(BaseSource):
 
     def fetch(self) -> list[dict[str, Any]]:
         results = []
-        for url in self.event_urls():
-            detail = self.detail(url)
-            if not detail:
-                continue
-            event = self.normalize(detail, url)
+        rows = self.listing_rows()
+        detail_failures: list[str] = []
+        fallback_normalized = 0
+        for url, listing_row in rows:
+            try:
+                detail = self.detail(url)
+            except Exception:
+                detail = None
+            if detail:
+                event = self.normalize(detail, url)
+            elif listing_row:
+                detail_failures.append(url)
+                fallback_normalized += 1
+                event = self.normalize_listing_row(listing_row, url)
+            else:
+                detail_failures.append(url)
+                event = None
             if event:
                 results.append(event)
+        if hasattr(self, "_runtime_details"):
+            self._runtime_details["detail_fetch_failures"] = detail_failures
+            self._runtime_details["listing_fallback_events"] = fallback_normalized
         return results
+
+    def collect(self):
+        result = super().collect()
+        if hasattr(self, "_runtime_details"):
+            result.health.details.update(self._runtime_details)
+            nonfatal = self._runtime_details.get("listing_errors") or []
+            if result.events and nonfatal:
+                result.health.errors.extend(nonfatal[:4])
+        return result
 
 
 class GDGHyderabadSource(BaseSource):
