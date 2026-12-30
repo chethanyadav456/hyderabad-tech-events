@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-30T10:04:58Z`
+Last successful synchronization: `2026-12-30T13:20:13Z`
 
 Tracking **32** upcoming events, including **3** hackathons. Times are shown in IST.
 
@@ -40,6 +40,7 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 | 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
 | 06 Jan 2027, 10:00 AM - 5:30 PM IST | [ISGBB Demo Day](https://luma.com/59vsr5fm) | Startup/Networking | College of Engineering Osmania University | **Free** | Luma | [Register](https://luma.com/59vsr5fm) |
+| 06 Jan 2027, 5:00 PM - 8:00 PM IST | [The Leadership Table: AI, Tech &amp; Talent](https://luma.com/skmmelnz) | AI/ML | HITEC City | **Free** | Luma | [Register](https://luma.com/skmmelnz) |
 
 ### Upcoming Hackathons
 
@@ -218,4 +219,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-30 10:04:58 UTC
+Last updated: 2026-12-30 13:20:13 UTC
