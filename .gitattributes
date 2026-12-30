@@ -1,0 +1,2 @@
+# iCalendar requires CRLF line endings, which Git otherwise reports as trailing whitespace.
+data/events.ics whitespace=-trailing-space

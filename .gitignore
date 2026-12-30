@@ -6,6 +6,8 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
+.venv-*/
 ENV/
 build/
 develop-eggs/
@@ -33,6 +35,7 @@ wheels/
 
 # Testing
 .pytest_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 
@@ -41,3 +44,7 @@ htmlcov/
 
 # OS
 Thumbs.db
+
+# Runtime HTTP cache and local secrets
+.cache/
+.env

@@ -5,24 +5,12 @@
 default: true
 
 # MD013/line-length - Line length
-MD013:
-  # Number of characters
-  line_length: 120
-  # Number of characters for headings
-  heading_line_length: 80
-  # Number of characters for code blocks
-  code_block_line_length: 120
-  # Include code blocks
-  code_blocks: false
-  # Include tables
-  tables: false
-  # Include headings
-  headings: true
+MD013: false
 
 # MD033/no-inline-html - Inline HTML
 MD033:
   # Allowed elements
-  allowed_elements: ['br', 'details', 'summary', 'kbd']
+  allowed_elements: ['br', 'details', 'summary', 'kbd', 'div', 'img']
 
 # MD041/first-line-heading - First line in file should be a top level heading
 MD041: false

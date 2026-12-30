@@ -111,8 +111,8 @@ body:
         ### What happens next?
         
         1. A maintainer will review your submission within 24-48 hours
-        2. If approved, the event will be added to `data/events.json`
-        3. The README will be automatically updated within 24 hours
+        2. If approved, the event will be added to `data/manual-events.json` or reconciled with automated source data
+        3. The README will be automatically updated by the next successful scheduled aggregation
         4. You'll be notified when your event is live!
         
         Thank you for contributing to the Hyderabad tech community! 🚀

@@ -1,203 +1,123 @@
 # Contributing to Hyderabad Tech Events
 
-Thank you for your interest in contributing! This guide will help you add tech events to our community list.
+Thank you for helping keep Hyderabad's technology event list accurate and useful.
 
-## Table of Contents
+## Ways to contribute
 
-- [How to Add an Event](#how-to-add-an-event)
-- [Event Criteria](#event-criteria)
-- [JSON Schema](#json-schema)
-- [Review Process](#review-process)
-- [Code of Conduct](#code-of-conduct)
+### Report or submit an event with an issue
 
-## How to Add an Event
+1. Open [Issues](../../issues).
+2. Choose the **Add Event** template.
+3. Fill in the event name, link, location, date, and time.
+4. Submit the issue.
 
-You can contribute events in two ways:
+A maintainer can convert correct submissions into manual entries.
 
-### Method 1: Pull Request (Recommended for GitHub Users)
+### Add a manual event with a pull request
 
-1. **Fork the repository** to your GitHub account
-2. **Clone your fork** locally:
+Manual events belong in `data/manual-events.json`, not directly in the generated `data/events.json`. The generated file is overwritten by the aggregation pipeline.
 
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/hyderabad-tech-events.git
-   cd hyderabad-tech-events
-   ```
-
-3. **Create a new branch**:
+1. Fork and clone the repository.
+2. Create a branch.
+3. Edit `data/manual-events.json`.
+4. Validate locally:
 
    ```bash
-   git checkout -b add-event-name-here
+   python -m pip install -r requirements.txt
+   python -m src.cli validate
+   python -m src.cli generate-readme
    ```
 
-4. **Edit `data/events.json`** and add your event following the [JSON schema](#json-schema)
-5. **Test locally** (optional but recommended):
+5. Commit and open a pull request.
 
-   ```bash
-   python scripts/generate_readme.py
-   ```
+## Manual event format
 
-6. **Commit your changes**:
-
-   ```bash
-   git add data/events.json
-   git commit -m "Add Event: Your Event Name"
-   ```
-
-7. **Push to your fork**:
-
-   ```bash
-   git push origin add-event-name-here
-   ```
-
-8. **Create a Pull Request** on GitHub from your fork to the main repository
-
-### Method 2: Issue Form (Easiest for Non-Technical Users)
-
-1. Go to the [Issues page](../../issues)
-2. Click **"New Issue"**
-3. Select the **"Add Event"** template
-4. Fill in all required fields
-5. Submit the issue
-
-A maintainer will review your submission and add it to the database.
-
-## Event Criteria
-
-To maintain quality, all events must meet these criteria:
-
-✅ **Tech-Related**: Software development, AI/ML, cloud computing, startups,
-blockchain, data science, cybersecurity, IoT, or related technologies
-
-✅ **Location**: Must be in Hyderabad or the surrounding metropolitan area, India
-
-✅ **Valid Link**: Must include a working link to the event page
-(Meetup.com, Eventbrite, official website, etc.)
-
-✅ **Future Date**: Event must be scheduled for a future date (past events are automatically removed)
-
-✅ **Complete Information**: All fields (name, link, location, datetime) must be provided
-
-❌ **Not Accepted**: Non-tech events, events outside Hyderabad, spam, or duplicate entries
-
-## JSON Schema
-
-When editing `data/events.json`, follow this exact format:
-
-```json
-{
-  "name": "Event Name",
-  "link": "https://event.website.com/event-page",
-  "location": "Hyderabad, India",
-  "datetime": "2026-01-15 18:00",
-  "end_time": "2026-01-15 20:00",
-  "type": "online"
-}
-```
-
-### Field Descriptions
-
-| Field | Type | Format | Example | Required |
-|-------|------|--------|---------|----------|
-| `name` | String | Event title | "AI & ML Meetup" | ✅ Yes |
-| `link` | String | Valid URL | "<https://meetup.com/...>" | ✅ Yes |
-| `location` | String | City, Country | "Hyderabad, India" | ✅ Yes |
-| `datetime` | String | YYYY-MM-DD HH:MM | "2026-01-15 18:00" | ✅ Yes |
-| `end_time` | String | YYYY-MM-DD HH:MM | "2026-01-15 20:00" | ❌ No |
-| `type` | String | "online" or "in-person" | "online" | ❌ No |
-
-### Date/Time Format
-
-- **Format**: `YYYY-MM-DD HH:MM` (24-hour format)
-- **Timezone**: IST (Indian Standard Time) assumed
-- **Start Time**: `datetime` - Required, when the event starts
-- **End Time**: `end_time` - Optional, when the event ends
-- **Example**: `"datetime": "2026-01-15 18:00", "end_time": "2026-01-15 20:00"`
-  means January 15, 2026 from 6:00 PM to 8:00 PM IST
-
-### Complete Example
+Use ISO 8601 datetimes. Include the `+05:30` offset for Hyderabad local time.
 
 ```json
 [
   {
-    "name": "Hyderabad Python Deve,
-    "end_time": "2026-02-01 21:00"lopers Meetup",
-    "link": "https://www.meetup.com/hyderabad-python/events/12345/",
-    "location": "Hyderabad, India",
-    "datetime": "2026-02-01 18:30"
-  },
-  {
-    "name": "Startup Founders Networking Event",
-    "link": "https://www.eventbrite.com/e/startup-networking-hyderabad",
-    "location": "Hyderabad, India",
-    "datetime": "2026-02-10 19:00"
+    "id": "manual-example-python-meetup-2027-01-10",
+    "title": "Hyderabad Python Developers Meetup",
+    "description": "Python talks, networking, and community announcements.",
+    "start_at": "2027-01-10T18:30:00+05:30",
+    "end_at": "2027-01-10T20:30:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "venue": "T-Hub",
+    "address": "HITEC City, Hyderabad",
+    "format": "in-person",
+    "organizer": "HydPy",
+    "registration_url": "https://example.com/register",
+    "source_url": "https://example.com/event",
+    "tags": ["python", "community"],
+    "price_status": "free",
+    "registration_status": "open"
   }
 ]
 ```
 
-**Important Notes:**
+### Field guidance
 
-- Maintain valid JSON syntax (commas between entries, proper quotes)
-- Keep events sorted by date (optional, but helpful)
-- Don't add duplicate events (check existing entries first)
+| Field | Required | Notes |
+| --- | --- | --- |
+| `title` | Yes | Exact public event title |
+| `start_at` | Yes | ISO datetime with timezone offset |
+| `end_at` | No | ISO datetime with timezone offset when known |
+| `registration_url` or `link` | Yes | Public event or registration page |
+| `venue` | Yes for physical events | Do not invent a venue |
+| `address` | No | Full address when publicly available |
+| `format` | Yes | `in-person`, `online`, or `hybrid` |
+| `organizer` | No | Community, company, or institution |
+| `description` | No | Short factual description |
+| `tags` | No | Relevant technology topics |
+| `price_status` | No | `free`, `paid`, or `unknown` |
+| `registration_status` | No | `open`, `closed`, `sold_out`, `waitlist`, or `unknown` |
 
-## Review Process
+Legacy keys such as `name`, `link`, `location`, `datetime`, `end_time`, and `type` are still accepted by the manual adapter for compatibility, but new entries should use the format above.
 
-All contributions go through a review process:
+## Event criteria
 
-1. **Automated Checks**:
-   - JSON syntax validation
-   - Link validation (checks if URL is accessible)
-   - Date format validation
+Accepted events are:
 
-2. **Manual Review**:
-   - Verify event is tech-related and in Hyderabad
-   - Check for duplicate entries
-   - Confirm event link is legitimate
-   - Ensure all information is accurate
+- Related to software, AI, data, cloud, cybersecurity, developer tools, open source, product engineering, startups, hackathons, or technical networking
+- Located in Hyderabad, Secunderabad, HITEC City, Madhapur, Gachibowli, Financial District, Kondapur, or nearby metropolitan areas
+- Online events with a clear Hyderabad community connection
+- Publicly verifiable through a stable event link
+- Scheduled in the future or currently active
 
-3. **Approval & Merge**:
-   - Once approved, your contribution is merged
-   - The README is automatically updated within 24 hours
-   - You'll be credited in the commit history
+Rejected content includes:
 
-**Review Timeline**: Most submissions are reviewed within 24-48 hours.
+- Spam, scams, or misleading promotions
+- Non-technical lifestyle, religious, dating, sports, medical, or general business events
+- Events outside Hyderabad without a relevant Hyderabad community connection
+- Children's-only classes or unrelated school programs
+- Duplicate entries
+- Pure course advertising with no meaningful community or event value
 
-## Best Practices
+## Review process
 
-- **One event per PR**: If adding multiple events, create separate PRs for easier review
-- **Descriptive commit messages**: Use format `Add Event: [Event Name]`
-- **Verify information**: Double-check all details before submitting
-- **Check for duplicates**: Search existing events to avoid duplicates
-- **Update outdated info**: If you notice incorrect information, please submit a fix
+Automated checks validate JSON syntax, schema shape, duplicate source identities, and deterministic tests. Maintainers also review:
 
-## Code of Conduct
+- Whether the event is genuinely technology or startup related
+- Whether the Hyderabad connection is accurate
+- Whether dates and times are correct
+- Whether the link is public and stable
+- Whether the event duplicates an automated source record
 
-We are committed to providing a welcoming and inclusive environment. By participating, you agree to:
+Most submissions are reviewed within 24 to 48 hours.
 
-- Be respectful and considerate
-- Accept constructive criticism gracefully
-- Focus on what's best for the community
-- Show empathy towards other community members
+## Code contributions
 
-**Zero tolerance for**:
+Before opening a pull request:
 
-- Spam or promotional content unrelated to tech events
-- Harassment or discriminatory language
-- Intentionally submitting false information
+```bash
+python -m pip install -r requirements.txt
+pytest -m "not live"
+python -m src.cli validate
+```
 
-## Questions?
+Read [docs/architecture.md](docs/architecture.md) and [docs/adding-sources.md](docs/adding-sources.md) before changing the pipeline or adding a source adapter.
 
-If you have questions or need help:
+## Community standards
 
-1. Check existing [Issues](../../issues) for similar questions
-2. Open a new issue with the "Question" label
-3. Reach out to maintainers via GitHub
-
-## Thank You! 🙏
-
-Your contributions help make Hyderabad's tech community more connected and vibrant!
-
----
-
-*This document is inspired by [GitHub's contributing guidelines](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors).*
+Be respectful and constructive. Do not intentionally submit false information, spam, malicious links, or promotional content unrelated to the Hyderabad technology community.

@@ -1,0 +1,233 @@
+timezone: Asia/Kolkata
+location:
+  city: Hyderabad
+  latitude: 17.3850
+  longitude: 78.4867
+  radius_km: 55
+  names:
+    - hyderabad
+    - secunderabad
+    - hitec city
+    - madhapur
+    - gachibowli
+    - financial district
+    - kondapur
+    - cyberabad
+    - iiit hyderabad
+    - iit hyderabad
+    - isb
+    - t-hub
+filtering:
+  include_online_with_hyderabad_connection: true
+  tech_keywords:
+    software: [tech, technology, technologies, software, software development, developer, programming, coding, engineer, engineering]
+    ai_ml: [ai, artificial intelligence, machine learning, ml, genai, generative ai, llm, deep learning, agentic, copilot, prompt]
+    data: [data science, data engineering, analytics, big data, iceberg, database, sql, databricks]
+    cloud: [cloud, aws, azure, gcp, google cloud, kubernetes, serverless]
+    devops: [devops, sre, ci/cd, docker, platform engineering, observability]
+    web_mobile: [javascript, typescript, react, angular, vue, node, python, java, flutter, android, ios, mobile, web]
+    blockchain: [blockchain, web3, crypto, ethereum, solana]
+    security: [cybersecurity, cyber security, security, ethical hacking, hacking, infosec, ctf]
+    open_source: [open source, foss, linux, apache]
+    hackathon: [hackathon, hack, code sprint, coding challenge, buildathon]
+    startup: [startup, founder, entrepreneurship, entrepreneur, investor, pitch, demo day]
+    product: [product management, product engineering, ux, agile, robotics]
+    competitive_programming: [competitive programming, codechef, codeforces, icpc, contest]
+  exclude_keywords:
+    - astrology
+    - spiritual
+    - religion
+    - dating
+    - singles
+    - yoga
+    - meditation
+    - real estate investment
+    - stock market investing
+    - parenting
+    - kids only
+    - marathon
+    - walkathon
+    - cycling
+    - bicycling
+    - sound bath
+    - real estate agents
+    - retirement planning
+    - toastmasters
+    - free medical camp
+    - medical camps
+    - vedic mathematics
+    - vedic maths
+    - 2nd to 12th grade
+    - age group
+    - summer camp
+    - albert's list
+    - this event is being promoted by many groups
+    - literary
+    - cultural hub
+    - mind power
+    - medical coding
+    - silicon valley business networking
+    - free demo
+    - quality thought
+    - live demo
+    - training in hyderabad
+    - practical course
+    - full stack training
+    - cad center hyderabad
+    - entrance test
+    - entrance exam
+    - admissions open
+    - admission open
+    - construction exhibition
+    - construction trends
+    - water industry
+    - aqua expo
+    - study abroad
+  spam_keywords:
+    - make money fast
+    - guaranteed income
+    - crypto giveaway
+categories:
+  Hackathon: [hackathon, hack, buildathon, code sprint, coding challenge, game jam]
+  AI/ML: [ai, artificial intelligence, machine learning, genai, generative ai, llm, deep learning, agentic, copilot, prompt]
+  Cybersecurity: [cybersecurity, cyber security, infosec, ethical hacking, security, ctf, cryptography, encryption, post quantum]
+  Data Science: [data science, data engineering, analytics, big data, iceberg, database, databricks]
+  Cloud Computing: [cloud, aws, azure, gcp, google cloud, serverless]
+  DevOps/SRE: [devops, sre, kubernetes, docker, ci/cd, observability, platform engineering]
+  Blockchain/Web3: [blockchain, web3, crypto, ethereum, solana]
+  Open Source: [open source, foss, linux, apache]
+  Competitive Programming: [competitive programming, codechef, codeforces, contest, icpc]
+  Web/Mobile Development: [javascript, typescript, react, angular, vue, node, python, java, flutter, android, ios, mobile, web]
+  Product Engineering: [product management, product engineering, ux, design, agile]
+  Developer Conference: [conference, summit, devfest, pyconf, developer conference]
+  Startup/Networking: [startup, founder, entrepreneurship, entrepreneur, investor, pitch, demo day, networking]
+  Technical Workshop: [workshop, bootcamp, hands-on, training, masterclass]
+sources:
+  manual:
+    enabled: true
+    path: data/manual-events.json
+  luma:
+    enabled: true
+    latitude: 17.3850
+    longitude: 78.4867
+    pagination_limit: 50
+    max_pages: 6
+    fetch_details: true
+    fetch_event_pages: false
+    calendars: []
+    max_calendars: 12
+    max_calendar_pages: 2
+    max_detail_events: 80
+    queries:
+      - slug: tech
+      - slug: ai
+      - slug: null
+  meetup:
+    enabled: true
+    topics:
+      - technology
+      - ai
+      - machine-learning
+      - data-science
+      - computer-programming
+      - cybersecurity
+      - devops
+      - blockchain
+      - cryptocurrency
+      - product-management
+      - ios
+      - ux-design
+      - salesforce
+    seed_groups:
+      - hydpygroup
+      - aws-user-group-hyderabad
+      - startuphyderabad
+    max_group_pages: 35
+    fetch_event_details: true
+    max_event_details: 40
+  eventbrite:
+    enabled: true
+    pages:
+      - https://www.eventbrite.com/d/india--hyderabad/tech-events/
+      - https://www.eventbrite.com/d/india--hyderabad/technology/
+    max_pages: 2
+  unstop:
+    enabled: true
+    opportunity_types: [hackathons, competitions]
+    search_term: hyderabad
+    max_pages: 3
+    per_page: 25
+    fetch_details: true
+  devfolio:
+    enabled: true
+    filters: [application_open, upcoming]
+    page_size: 30
+    max_pages: 2
+  hackerearth:
+    enabled: true
+    use_featured_feed: true
+    use_compete_feed: true
+  gdg_hyderabad:
+    enabled: true
+    chapter_url: https://gdg.community.dev/gdg-hyderabad/
+  aws_user_group:
+    enabled: true
+    url: https://awsughyd.com/event-directory/
+  thub:
+    enabled: true
+    url: https://www.t-hub.co/events-calendar
+  hysea:
+    enabled: true
+    urls:
+      - https://hysea.in/events/
+      - https://hysea.in/upcoming-events/
+  tie_hyderabad:
+    enabled: true
+    url: https://tiehyderabad.org/events
+  microsoft_reactor:
+    enabled: true
+    api_url: https://developer.microsoft.com/reactor/api/events
+    # Empty means all formats. Worldwide volume is currently small.
+    formats: null
+    max_pages: 12
+
+  cie_iiit:
+    enabled: true
+    url: https://cie.iiit.ac.in/events/
+    max_detail_pages: 12
+  iiit_hyderabad:
+    enabled: true
+    url: https://www.iiit.ac.in/category/events/
+    max_detail_pages: 8
+  feeds:
+    enabled: true
+    feeds: []
+notifications:
+  enabled: true
+  dry_run: false
+  send_images: false
+  notify_new_events: true
+  notify_event_updates: true
+  notify_reminders: true
+  notify_weekly_digest: true
+  max_new_event_notifications: 5
+  reminder_hours_before: 24
+  reminder_window_hours: 3
+  weekly_digest_limit: 20
+  channel_url: https://t.me/eventshyderabad
+http:
+  timeout_seconds: 25
+  max_retries: 3
+  min_interval_seconds: 0.7
+  host_min_intervals:
+    gdg.community.dev: 2.1
+  cache_dir: .cache/http
+  use_cache: true
+  cache_max_entries: 300
+  cache_max_age_hours: 72
+  cache_max_response_bytes: 512000
+pipeline:
+  archive_after_hours: 24
+  source_concurrency: 2
+  detail_concurrency: 4
+  max_description_chars: 1200

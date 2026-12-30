@@ -7,13 +7,9 @@ config:
     allowed_elements:
       - div
       - img
-  
-  # Increase line length limit for long links
-  MD013:
-    line_length: 200
-    heading_line_length: 120
-    code_block_line_length: 200
-    tables: false
+
+  # Tables and reference links can legitimately be long
+  MD013: false
 
 # Ignore auto-generated README
 ignores:

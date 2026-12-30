@@ -13,36 +13,110 @@ A curated, community-driven list of tech meetups, startup events, and networking
 **📢 Join our [Telegram Channel](https://t.me/eventshyderabad) (@eventshyderabad) to get instantly notified whenever a new event is created/hosted!**
 
 > [!NOTE]
-> This list is automatically updated daily and shows only upcoming events.
+> This list is automatically updated every three hours and shows only active or upcoming events.
 
-## Upcoming Events
+<!-- GENERATED:EVENTS:START -->
 
-*No upcoming events at the moment. Check back soon or [contribute an event](CONTRIBUTING.md)!*
+## Upcoming Tech Events
 
+Last successful synchronization: `2026-12-30T01:26:40Z`
 
-## Past Events
+Tracking **32** upcoming events, including **3** hackathons. Times are shown in IST.
 
-| Name | Location | Date/Time | Link |
-| ---- | -------- | --------- | ---- |
-| AI-First Engineering: How Agents Are Changing Software Development 🌐 | Online | Jul 25 2026, 16:00 - 18:00 | [Click here](https://www.meetup.com/agentic-engineering-and-modern-deployments/events/315549201 "Visit event page") |
-| Agentic Testers Day Hyderabad | T Hub Phase 2 | Jun 13 2026, 14:00 - 18:00 | [Click here](https://www.meetup.com/agentic-ai-community-hyderabad/events/314626300/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2&member_id=365174433 "Visit event page") |
-| The Modern AI Stack | EPAM | May 31 2026, 09:30 - 16:00 | [Click here](https://luma.com/fivxivbo?tk=8Anz6r "Visit event page") |
-| Cyberslay Meet up - Hyderabad | Segment Spaces 15th Floor | May 30 2026, 10:00 - 13:00 | [Click here](https://luma.com/8h560yfz?tk=RZVCc2 "Visit event page") |
-| GrafanaCON Local meetup Hyderabad | Tech Mahindra Learning World | May 30 2026, 09:30 - 16:00 | [Click here](https://www.meetup.com/grafana-friends-hyderabad/events/314211501/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2&member_id=365174433 "Visit event page") |
-| SREday Hyderabad 2026 Q2 | Knowledge City Road | May 27 2026, 09:00 - 17:00 | [Click here](https://luma.com/sreday-2026-hyderabad-q2?tk=R4xmgm "Visit event page") |
-| Scaling AI in Organisations | DevX | May 23 2026, 10:00 - 13:00 | [Click here](https://luma.com/snts5g1i?tk=SwRBLY "Visit event page") |
-| GenAI in Production (RAG + Agents) | To Be Announced | May 16 2026, 10:00 - 12:30 | [Click here](https://luma.com/hslrfd8m?tk=92rVsO "Visit event page") |
-| HydPy is hosting an NVIDIA Nemotron 3 Super Workshop - India | IIIT HYDERABAD | May 16 2026, 09:00 - 17:00 | [Click here](https://luma.com/eeief3il?tk=UsOSVp "Visit event page") |
-| AI Builders Meet-up- Hyderabad | People Tech Group | May 03 2026, 17:00 - 19:30 | [Click here](https://luma.com/xvv23l9q?tk=AnKR70 "Visit event page") |
+### Today's Events
 
-*Showing 10 most recent events. Total past events: 37*
+| Date | Event | Category | Venue | Price | Source | Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30 Dec 2026, 9:00 AM - 3:30 PM IST | [AWS Cloud Arcade](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) | Cloud Computing | KLH University Kanchan Block | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) |
+| 30 Dec 2026, 11:00 AM - 1:00 PM IST | [Introduction To AWS](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) | Cloud Computing | Geethanjali College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) |
+
+### This Week
+
+| Date | Event | Category | Venue | Price | Source | Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30 Dec 2026, 9:00 AM - 3:30 PM IST | [AWS Cloud Arcade](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) | Cloud Computing | KLH University Kanchan Block | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) |
+| 30 Dec 2026, 11:00 AM - 1:00 PM IST | [Introduction To AWS](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) | Cloud Computing | Geethanjali College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) |
+| 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
+| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
+| 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
+
+### Upcoming Hackathons
+
+| Date | Event | Category | Venue | Price | Source | Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
+| 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
+| 22 Jan 2027 - 23 Jan 2027, time TBA | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Hackathon | Hyderabad Institute of Technology and Management | **Free** | Unstop | [Register](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) |
+
+### All Upcoming Events
+
+| Date | Event | Category | Venue | Price | Source | Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30 Dec 2026, 9:00 AM - 3:30 PM IST | [AWS Cloud Arcade](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) | Cloud Computing | KLH University Kanchan Block | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) |
+| 30 Dec 2026, 11:00 AM - 1:00 PM IST | [Introduction To AWS](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) | Cloud Computing | Geethanjali College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) |
+| 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
+| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
+| 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
+| 06 Jan 2027, 10:00 AM - 5:30 PM IST | [ISGBB Demo Day](https://luma.com/59vsr5fm) | Startup/Networking | College of Engineering Osmania University | **Free** | Luma | [Register](https://luma.com/59vsr5fm) |
+| 06 Jan 2027, 5:00 PM - 8:00 PM IST | [The Leadership Table: AI, Tech &amp; Talent](https://luma.com/skmmelnz) | AI/ML | HITEC City | **Free** | Luma | [Register](https://luma.com/skmmelnz) |
+| 06 Jan 2027, 11:30 PM IST - 07 Jan 2027, 12:30 AM IST | [Become an AI Builder in 2027: Inside the ODSC AI Accelerator](https://meetup.com/odsc-hyderabad-data-science/events/317671311) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/odsc-hyderabad-data-science/events/317671311) |
+| 07 Jan 2027, 6:00 PM - 6:30 PM IST | [Super Intelligence Creators Circle Hyderabad (Online)](https://luma.com/daaj9ui6) | AI/ML | Online | **Free** | Luma | [Register](https://luma.com/daaj9ui6) |
+| 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
+| 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
+| 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
+| 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
+| 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.24 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
+| 09 Jan 2027, 10:30 AM - 11:30 AM IST | [Nutanix User Group India \| Community Meetup #2](https://meetup.com/nutanix-user-group-india/events/317819102) | AI/ML | siliconops.ai | **Free** | Meetup | [Register](https://meetup.com/nutanix-user-group-india/events/317819102) |
+| 09 Jan 2027, 12:00 PM - 1:30 PM IST | [Primewise Founders Club National Networking Event- Hyderabad (Online)](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) | Startup/Networking | Online | **Free** | Meetup | [Register](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) |
+| 09 Jan 2027, 2:00 PM - 6:00 PM IST | [Codex Community Workshop - Hyderabad: Problem First, Code Last](https://luma.com/ayw5vc96) | Technical Workshop | Madhura Nagar Colony | **Free** | Luma | [Register](https://luma.com/ayw5vc96) |
+| 09 Jan 2027, 3:00 PM - 5:00 PM IST | [AI Marketing Circle - 4th Edition](https://meetup.com/idoneseo/events/317943425) | Startup/Networking | CloudMellow | Paid INR 499 | Meetup | [Register](https://meetup.com/idoneseo/events/317943425) |
+| 13 Jan 2027, 10:30 PM IST - 14 Jan 2027, 12:30 AM IST | [Jan 13 - Physical AI Meetup: General Purpose Robots](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317750292) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317750292) |
+| 14 Jan 2027, 9:30 PM - 10:30 PM IST | [Simplifying and securing Agent Identity with an AI Gateway](https://meetup.com/kong-hyderabad/events/317834935) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317834935) |
+| 14 Jan 2027, 10:30 PM IST - 15 Jan 2027, 12:30 AM IST | [Jan 14 - MCP, Agents and Skills Meetup](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317403964) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317403964) |
+| 15 Jan 2027, 6:00 PM - 8:00 PM IST | [Founder Night Out: Meet Hyderabad's AI Founders, Investors and Operators](https://meetup.com/hyderabad-startup-founder-101/events/317930960) | Startup/Networking | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317930960) |
+| 16 Jan 2027, 10:00 AM - 4:00 PM IST | [Apache Iceberg Meetup HYD](https://luma.com/olake-iceberg-hyd) | Data Science | Microsoft India | **Free** | Luma +1 | [Register](https://luma.com/olake-iceberg-hyd) |
+| 20 Jan 2027, 9:30 PM - 10:30 PM IST | [Blockchain Privacy for Institutions](https://meetup.com/lfdt-hyderabad/events/317704545) | Blockchain/Web3 | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317704545) |
+| 21 Jan 2027, 10:30 PM - 11:30 PM IST | [Post Quantum Cryptography Learning Group: Kickoff](https://meetup.com/lfdt-hyderabad/events/317840870) | Cybersecurity | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317840870) |
+| 22 Jan 2027 - 23 Jan 2027, time TBA | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Hackathon | Hyderabad Institute of Technology and Management | **Free** | Unstop | [Register](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) |
+| 26 Jan 2027, 9:30 PM - 10:30 PM IST | [Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano](https://meetup.com/lfdt-hyderabad/events/317415647) | Blockchain/Web3 | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317415647) |
+| 02 Apr 2027, 10:00 AM - 6:00 PM IST | [Leaf Tech Expo](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) | General Tech | HITEX EXHIBITION CENTER | **Free** | Eventbrite | [Register](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) |
+| 12 May 2027, 6:00 PM - 8:00 PM IST | [Women in Tech Hyderabad - OutGeekWomen](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) | General Tech | Hyderabad | Paid | Eventbrite | [Register](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) |
+| 31 Oct 2027, 6:00 PM - 8:00 PM IST | [Spider Notebook AI Meetup - Hyderabad](https://eventbrite.com/e/spider-notebook-ai-meetup-hyderabad-tickets-1994280429449) | AI/ML | Syncpedia Technologies Private Limited | **Free** | Eventbrite | [Register](https://eventbrite.com/e/spider-notebook-ai-meetup-hyderabad-tickets-1994280429449) |
+| 19 Nov 2027, 3:00 PM - 6:00 PM IST | [Global CXO Awards 2027 - A Global Celebration of Leadership Excellence \| Entrepreneurs, Founders &amp; CXOs](https://luma.com/sntxhh0g) | Startup/Networking | T-Hub | Paid USD 17 | Luma | [Register](https://luma.com/sntxhh0g) |
+
+## Event Sources
+
+Events are aggregated from **Meetup** (19), **Luma** (8), **Eventbrite** (4), **Unstop** (2).
+
+Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
+
+## Recently Completed Events
+
+| Date | Event | Category | Venue | Price | Source | Register |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25 Jul 2026, 4:00 PM - 6:00 PM IST | [AI-First Engineering: How Agents Are Changing Software Development](https://meetup.com/agentic-engineering-and-modern-deployments/events/315549201) | AI/ML | Online | Unknown | Meetup | [Register](https://meetup.com/agentic-engineering-and-modern-deployments/events/315549201) |
+| 13 Jun 2026, 2:00 PM - 6:00 PM IST | [Agentic Testers Day Hyderabad](https://meetup.com/agentic-ai-community-hyderabad/events/314626300) | AI/ML | T Hub Phase 2 | Unknown | Meetup | [Register](https://meetup.com/agentic-ai-community-hyderabad/events/314626300) |
+| 31 May 2026, 9:30 AM - 4:00 PM IST | [The Modern AI Stack](https://luma.com/fivxivbo) | AI/ML | EPAM | Unknown | Luma | [Register](https://luma.com/fivxivbo) |
+| 30 May 2026, 10:00 AM - 1:00 PM IST | [Cyberslay Meet up - Hyderabad](https://luma.com/8h560yfz) | General Tech | Segment Spaces 15th Floor | Unknown | Luma | [Register](https://luma.com/8h560yfz) |
+| 30 May 2026, 9:30 AM - 4:00 PM IST | [GrafanaCON Local meetup Hyderabad](https://meetup.com/grafana-friends-hyderabad/events/314211501) | General Tech | Tech Mahindra Learning World | Unknown | Meetup | [Register](https://meetup.com/grafana-friends-hyderabad/events/314211501) |
+| 27 May 2026, 9:00 AM - 5:00 PM IST | [SREday Hyderabad 2026 Q2](https://luma.com/sreday-2026-hyderabad-q2) | General Tech | Knowledge City Road | Unknown | Luma | [Register](https://luma.com/sreday-2026-hyderabad-q2) |
+| 23 May 2026, 10:00 AM - 1:00 PM IST | [Scaling AI in Organisations](https://luma.com/snts5g1i) | AI/ML | DevX | Unknown | Luma | [Register](https://luma.com/snts5g1i) |
+| 16 May 2026, 10:00 AM - 12:30 PM IST | [GenAI in Production (RAG + Agents)](https://luma.com/hslrfd8m) | AI/ML | To Be Announced | Unknown | Luma | [Register](https://luma.com/hslrfd8m) |
+| 16 May 2026, 9:00 AM - 5:00 PM IST | [HydPy is hosting an NVIDIA Nemotron 3 Super Workshop - India](https://luma.com/eeief3il) | Technical Workshop | IIIT HYDERABAD | Unknown | Luma | [Register](https://luma.com/eeief3il) |
+| 03 May 2026, 5:00 PM - 7:30 PM IST | [AI Builders Meet-up- Hyderabad](https://luma.com/xvv23l9q) | AI/ML | People Tech Group | Unknown | Luma | [Register](https://luma.com/xvv23l9q) |
+
+*Showing 10 most recent completed events. Total archived events: 37*
+
+<!-- GENERATED:EVENTS:END -->
 
 ## Hyderabad Tech/Startup Communities
 
-Connect with these amazing tech communities in Hyderabad:
+Connect with these technology communities in Hyderabad:
 
 | Community | Type | Description | Link |
-| --------- | ---- | ----------- | ---- |
+| --- | --- | --- | --- |
 | HydPy - Hyderabad Python Users Group | Programming Language | Python enthusiasts community in Hyderabad. Regular meetups, workshops, and conferences focused on Python programming. | [Visit](https://www.hydpy.org/ "Visit community page") |
 | React Hyderabad | Programming Language | Community of React developers in Hyderabad. Meetups covering React, Next.js, and modern web development. | [Visit](https://reacthyderabad.com/ "Visit community page") |
 | eChai Startup Hyderabad | Startup/Entrepreneurship | Community for entrepreneurs, founders, and startup enthusiasts in Hyderabad. Networking events, demo days, and startup resources. | [Visit](https://www.meetup.com/startuphyderabad/ "Visit community page") |
@@ -53,103 +127,95 @@ Connect with these amazing tech communities in Hyderabad:
 | Hyderabad JavaScript | Programming Language | JavaScript developers community. Meetups covering JavaScript, Node.js, and modern web frameworks. | [Visit](https://www.meetup.com/hyderabad-javascript/ "Visit community page") |
 | Data Scientists Hyderabad | Data Science | Community for data science professionals and enthusiasts. Events on data analytics, visualization, and big data. | [Visit](https://www.meetup.com/data-scientists-hyderabad/ "Visit community page") |
 | Kubernetes Over Koffee ☕ | DevOps/Cloud | Cloud-native and Kubernetes community. Meetups on container orchestration, DevOps, and cloud infrastructure. | [Visit](https://www.meetup.com/kubernetes-over-koffee/ "Visit community page") |
-| Agentic Engineering and Modern Deployments | AI/ML | Hyderabad community exploring AI and agentic workflows across the software lifecycle — agent-assisted development (Cursor, Claude Code, MCP), workflow automation, and modern deployment strategies (edge, serverless, containers). For developers, DevOps engineers, PMs, and founders. | [Visit](https://www.meetup.com/agentic-engineering-and-modern-deployments "Visit community page") |
+| Agentic Engineering and Modern Deployments | AI/ML | Hyderabad community exploring AI and agentic workflows across the software lifecycle - agent-assisted development (Cursor, Claude Code, MCP), workflow automation, and modern deployment strategies (edge, serverless, containers). For developers, DevOps engineers, PMs, and founders. | [Visit](https://www.meetup.com/agentic-engineering-and-modern-deployments "Visit community page") |
 
 ## About This Project
 
-This repository maintains a crowdsourced list of technology and startup events in Hyderabad. The event list is automatically updated daily from our [events database](data/events.json).
+This repository automatically discovers, normalizes, filters, deduplicates, archives, and publishes technology and startup events in Hyderabad. The public event table is generated from machine-readable data and is refreshed by GitHub Actions every three hours.
+
+Primary integrations include Luma and Meetup. Supplementary adapters include Eventbrite, Unstop, Devfolio, HackerEarth, GDG Hyderabad, AWS User Group Hyderabad, T-Hub, HYSEA, TiE Hyderabad, IIIT Hyderabad, CIE IIIT Hyderabad, Microsoft Reactor, manual entries, and configurable RSS, Atom, or iCalendar feeds.
+
+## Documentation
+
+- [Architecture](docs/architecture.md): pipeline design, schema, deduplication, lifecycle, and storage
+- [Local setup](docs/setup.md): installation, commands, environment variables, and Telegram setup
+- [Event sources](docs/sources.md): verified collection methods and platform limitations
+- [Adding sources](docs/adding-sources.md): adapter development guide
+- [Operations](docs/operations.md): workflows, security, monitoring, recovery, and cost
+- [Troubleshooting](docs/troubleshooting.md): common data, workflow, and Telegram issues
 
 ## How to Contribute
 
-### Add an Event
+### Add an event
 
-#### Option 1: GitHub Issue (Easy)
+Use the [Add Event issue template](../../issues/new/choose) for the simplest submission path.
 
-1. Go to [Issues](../../issues/new/choose) → "Add Event"
-2. Fill out the form
-3. Submit!
+Developers can add curated entries to `data/manual-events.json` and open a pull request. Do not edit generated `data/events.json` directly because the aggregation pipeline overwrites it.
 
-<details>
-<summary><b>Option 2: Pull Request (Developers)</b></summary>
+### Event criteria
 
-```bash
-# Fork, then:
-git clone https://github.com/YOUR_USERNAME/hyderabad-tech-events.git
-cd hyderabad-tech-events
-git checkout -b add-event
+- Technology, developer, startup, product engineering, hackathon, or technical networking related
+- Located in Hyderabad or the surrounding metropolitan area
+- Online events must have a clear Hyderabad community connection
+- Publicly verifiable event or registration link
+- No spam, duplicates, misleading promotions, or unrelated lifestyle events
 
-# Edit data/events.json with this format:
-{
-  "name": "Your Event Name",
-  "link": "https://event-url.com",
-  "location": "Hyderabad, India",
-  "datetime": "2026-01-20 18:00",
-  "end_time": "2026-01-20 20:00"  # Optional
-}
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the manual event schema and review process.
 
-# Test locally (optional)
-python3 scripts/generate_readme.py
+## Automation
 
-# Submit PR
-git add data/events.json
-git commit -m "Add Event: Your Event Name"
-git push origin add-event
+```text
+Discover sources -> normalize -> filter -> deduplicate -> reconcile lifecycle
+-> write JSON/CSV/iCalendar -> regenerate README -> notify Telegram -> commit meaningful changes
 ```
 
-</details>
+The workflows include:
 
-### Event Criteria
-
-- ✅ Tech-related (software, AI/ML, startups, cloud, etc.)
-- ✅ Located in Hyderabad, India
-- ✅ Valid event link (Meetup, Eventbrite, official site)
-- ✅ Future date
-- ❌ No spam or duplicates
-
-### Review Process
-
-All submissions are reviewed within 24-48 hours. PRs must pass automated validation (JSON syntax, schema, duplicates) before merge.
+- Event aggregation every three hours
+- Twenty-four-hour event reminders
+- Weekly digest every Monday at 09:00 IST
+- Fixture tests and schema validation
+- Markdown linting
+- Manual execution through `workflow_dispatch`
 
 ## Project Structure
 
 ```text
-├── data/events.json           # Event database (edit this!)
-├── scripts/generate_readme.py # Converts JSON → Markdown
-├── .github/workflows/         # Auto-update workflows
-│   ├── update_readme.yml      # Daily README regeneration
-│   ├── validate.yml           # JSON validation on PRs
-│   └── markdown-lint.yml      # Markdown quality checks
-└── README.md                  # This file (auto-generated)
+├── config/sources.yml       # Source, filter, notification, and pipeline configuration
+├── data/manual-events.json  # Human-curated events
+├── data/events.json         # Generated active event database
+├── data/archive.json        # Generated completed event archive
+├── data/events.csv          # Generated spreadsheet export
+├── data/events.ics          # Generated calendar export
+├── data/state.json          # Source, lifecycle, and notification state
+├── docs/                    # Architecture and operational documentation
+├── scripts/                 # Migration and compatibility scripts
+├── src/                     # Aggregation application
+└── tests/                   # Fixture and optional live integration tests
 ```
-
-**How it works:** Edit `events.json` → CI validates → Maintainer reviews →
-Merge → README auto-updates
 
 ## Community Standards
 
 This project follows GitHub community best practices:
 
-- 📖 [Contributing Guidelines](CONTRIBUTING.md) - Detailed contribution
-  instructions
-- 📋 [Code of Conduct](https://github.com/chethanyadav456/hyderabad-tech-events/blob/main/CONTRIBUTING.md#code-of-conduct) - Be respectful and inclusive
-- 🐛 [Issue Templates](.github/ISSUE_TEMPLATE/) - Structured event submissions
-- ✅ [Pull Request Template](.github/pull_request_template.md) - Checklist for contributions
-- ⚖️ [MIT License](LICENSE) - Open source and free to use
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Issue Templates](.github/ISSUE_TEMPLATE/)
+- [Pull Request Template](.github/pull_request_template.md)
+- [MIT License](LICENSE)
 
 ### Repository Health
 
 ![GitHub issues](https://img.shields.io/github/issues/chethanyadav456/hyderabad-tech-events)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/chethanyadav456/hyderabad-tech-events)
 ![GitHub last commit](https://img.shields.io/github/last-commit/chethanyadav456/hyderabad-tech-events)
-![GitHub](https://img.shields.io/github/license/chethanyadav456/hyderabad-tech-events)
+![GitHub license](https://img.shields.io/github/license/chethanyadav456/hyderabad-tech-events)
 
 ## Maintainers
 
 - [@chethanyadav456](https://github.com/chethanyadav456)
 
-Questions? [Open an issue](../../issues) or check our
-[Contributing Guidelines](CONTRIBUTING.md).
+Questions? [Open an issue](../../issues) or read the [documentation](docs/architecture.md).
 
 ---
 
-Last updated: 2026-12-28 00:46:27 UTC
+Last updated: 2026-12-30 01:26:40 UTC

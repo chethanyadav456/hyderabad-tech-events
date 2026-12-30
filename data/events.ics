@@ -1,0 +1,751 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hyderabad-tech-events//events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:evt_bd16259b7f46b1afc110@hyderabad-tech-events
+DTSTAMP:20261229T232156Z
+DTSTART:20261230T033000Z
+DTEND:20261230T100000Z
+SUMMARY:AWS Cloud Arcade
+DESCRIPTION:Press start! Join **AWS Student Builder Group at Koneru Lakshma
+ iah Hyderabad - Bowrampet Campus** for a full-day\, hands-on building game
+ .This is not a lecture. You get a 4×4 bingo card with 16 real builder tas
+ ks. Complete a task\, show proof\, tick the square\, level up.**What you'l
+ l do:**✅ Verify your AWS Student Builder status✅ Login to AWS Builder 
+ Center + complete your profile✅ Install and sign in to AWS Kiro✅ Join 
+ the AI Bootcamp✅ Complete SimuLearn modules✅ Build a working app with 
+ Kiro✅ Add features and ship a live public URL✅ Draw a cloud architectu
+ re✅ Earn a badge✅ Showcase your work on LinkedIn + Builder Center**Fir
+ st 1 hour (8-9 AM):** Student Builder verification\, Builder Center login\
+ , and Kiro installation - everyone gets set up together.**Then:** the bing
+ o game begins\, square by square.**Who should come?**Beginners to advanced
+  builders. No AWS Console needed. Bring friends\, form a team\, help each 
+ other.**Bring:** Laptop\, charger\, college ID card. Builder ID required -
+  create https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampe
+ t-campus/events/318003906
+LOCATION:KLH University Kanchan Block\, Gandimaisamma to\, Miyapur Rd\, bes
+ ide DRK COLLEGE OF ENGINEERING AND TECHNOLOGY\, Bowrampet\, Hyderabad\, Te
+ langana 500043\, India
+URL:https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-cam
+ pus/events/318003906
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_8a07a857b1dd7559bd8a@hyderabad-tech-events
+DTSTAMP:20261228T220403Z
+DTSTART:20261230T053000Z
+DTEND:20261230T073000Z
+SUMMARY:Introduction To AWS
+DESCRIPTION:This is the inaugural event of the AWS Student Builder Group at
+  Geethanjali College of Engineering and Technology\, and it is open to stu
+ dents of all branches and experience levels. It is an interactive introduc
+ tory session that gives attendees a first look at Amazon Web Services and 
+ cloud computing. It will cover what cloud computing is and why it matters\
+ , the core AWS services and how they are used in the real world\, and the 
+ career opportunities in cloud. Attendees will also learn about the AWS Bui
+ lder Center\, the free AWS courses and hands-on labs (400+)\, and the free
+  AWS Certification exam vouchers available to members. The session ends wi
+ th details on how to join the club and take part in upcoming workshops. ht
+ tps://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technol
+ ogy/events/317874182/
+LOCATION:Geethanjali College of Engineering and Technology\, Keesara Mandal
+ \, Cheeryal Village\, Hyderabad\, Telangana 501303\, India
+URL:https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-te
+ chnology/events/317874182/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_34a392f6096075ba46e8@hyderabad-tech-events
+DTSTAMP:20261228T220352Z
+DTSTART:20261231T033000Z
+DTEND:20261231T053000Z
+SUMMARY:Inauguration Day
+DESCRIPTION:\\*AWS Student Builder Group - KLH Inauguration Day\\*Join us f
+ or the official inauguration of the AWS Student Builder Group at KL Univer
+ sity\, Hyderabad - Bowrampet Campus!This is where our journey begins. Meet
+  the core team\, learn what the Student Builder Group is all about\, and d
+ iscover how you can learn\, build\, and grow with AWS - through hands-on s
+ essions\, community events\, hackathons\, and real projects.Whether you ar
+ e a beginner curious about cloud or already building\, this community is f
+ or you.Started small. Ending big. ☁️🚀\\*What to expect:\\*\\- Offic
+ ial inauguration of AWS SBG KLH\\- Meet the core team\\- What we will do t
+ his year\\- How to join and get started with AWS Builder Center\\- Network
+ ing with fellow buildersCome\, be part . https://meetup.com/aws-sbg-at-kon
+ eru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388/
+LOCATION:KLH University\, Bowrampet\, ALEAP Industrial Area\, Bowrampet\, H
+ yderabad\, Telangana 500043\, India
+URL:https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-cam
+ pus/events/317906388/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_58131b82a1086e2c5f10@hyderabad-tech-events
+DTSTAMP:20261229T232156Z
+DTSTART:20270101T103000Z
+DTEND:20270101T123000Z
+SUMMARY:🚀 AWS Connect - Hyderabad
+DESCRIPTION:# 🚀 AWS Connect - Hyderabad**Hosted by:** AWS Student Builde
+ r Group - SNIST**Venue:** Amr Planet Burger### About the MeetupJoin us for
+  a fun-filled AWS community meetup bringing together AWS builders and enth
+ usiasts to connect\, exchange ideas\, and share experiences around AWS and
+  cloud technologies.Enjoy engaging AWS discussions\, exciting quizzes\, fu
+ n games\, and great conversations over delicious food while building meani
+ ngful connections with fellow members of the AWS community.### What to Exp
+ ect* Engaging discussions on AWS and cloud technologies* Sharing ideas\, e
+ xperiences\, and project insights* Exciting AWS quizzes and technology tri
+ via* Fun games and interactive activities* Food\, conversations\, and netw
+ orking with fellow AWS builders and enthusiasts**Great Food\, Great Conver
+ sations\, and Stronger Cloud Connections!**Come for the food\, stay for th
+ e connections\, and leave with new ideas! https://meetup.com/aws-sbg-at-sr
+ eenidhi-institute-of-science-and-technology/events/317898066/
+LOCATION:AMR Planet Mall\, 1\, Rd\, Sy no 373/1 & 373\, 3\, Trimulgherry - 
+ ECIL Rd\, Eshwar Nagar Colony\, Extn\, Moula Ali\, Secunderabad\, Telangan
+ a 500040\, India
+URL:https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-techno
+ logy/events/317898066/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_0aef335bbe09cddadcc7@hyderabad-tech-events
+DTSTAMP:20261228T220249Z
+DTSTART:20270102T103000Z
+DTEND:20270102T113000Z
+SUMMARY:On AI safety
+DESCRIPTION:AI Safety Hyderabad: Community Meetup As AI systems become incr
+ easingly capable\, questions around their safety\, alignment\, and impact 
+ on society are becoming more important than ever. We're bringing together 
+ people in Hyderabad who are interested in exploring these questions for an
+  informal meetup and conversation around AI safety. Whether you're a resea
+ rcher\, student\, engineer\, policy enthusiast\, or simply someone curious
+  about the future of AI\, this is an opportunity to meet others who share 
+ similar interests\, exchange ideas\, and get to know the growing AI safety
+  community. No presentations\, no formal agenda\, and no prerequisites. Ju
+ st an open conversation\, introductions\, and an opportunity to explore id
+ eas together. Come along if you're interested in topics like: AI alignment
+  and existential risk Interpretability\, robustness\, and evaluation AI go
+ vernance\, policy\, and regulation Societal impacts of increasingly capabl
+ e AI Technical AI safety research and career pathways The goal is s https:
+ //luma.com/cd2em6ze
+LOCATION:Knowledge City\, Knowledge City\, Ilabs Hyderabad Technology Centr
+ e\, Silpa Gram Craft Village\, Madhapur\, Hyderabad\, Telangana 500032\, I
+ ndia
+URL:https://luma.com/cd2em6ze
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_f09db7ad0251cdbbb238@hyderabad-tech-events
+DTSTAMP:20261228T220247Z
+DTSTART:20270105T043000Z
+DTEND:20270105T093000Z
+SUMMARY:Pitch to ivi
+DESCRIPTION:You are already building\, now build smarter Building a startup
+  that solves real problems and has the potential to create meaningful impa
+ ct at scale deserves the right platform. Whether you’re in healthcare\, 
+ consumer brands\, food & beverage\, sustainability\, manufacturing\, educa
+ tion\, retail\, finance\, logistics\, media\, services\, or any other sect
+ or - if you’re building something with ambition and purpose\, this is yo
+ ur opportunity to step forward. Be part of Cohort 6 of I-Venture Immersive
+  (ivi)- a launchpad for building high-impact startups. This is your chance
+  to showcase your innovation\, connect with mentors and unlock opportuniti
+ es within ISB’s powerful innovation ecosystem. Who Should Apply: Built f
+ or founders already in the trenches - not for those just exploring You hav
+ e an MVP with early revenue but haven’t reached PMF You’re pre-seed or
+  raising your first round You’re a solo founder or small team needing st
+ rong external input What to Expect: Live pitching to the ISB I-Venture Imm
+ e https://luma.com/idxynxv7
+LOCATION:I-Venture @ ISB\, I-Venture @ ISB\, A\, ISB\, Rd Number 6\, Gachib
+ owli\, Hyderabad\, Telangana 500111\, India
+URL:https://luma.com/idxynxv7
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_65094939500e507ed45f@hyderabad-tech-events
+DTSTAMP:20261228T220247Z
+DTSTART:20270106T043000Z
+DTEND:20270106T120000Z
+SUMMARY:ISGBB Demo Day
+DESCRIPTION:FINAL RSVP FORM Congratulations on being selected as one of the
+  41 startups for Innovations for Social Good and Better Bharat (ISGBB) pow
+ ered by Capgemini and implemented by BharatCares and SRF Foundation. ISGBB
+ \, aims to enable innovative\, technology-driven solutions to social chall
+ enges across India. The programme strengthens regional innovation ecosyste
+ ms across Gujarat\, Telangana\, Uttar Pradesh\, and Maharashtra by support
+ ing local startups and social enterprises to develop solutions that addres
+ s community needs. Demo Day Details: Demo Day is an event where startups p
+ resent their solutions to a panel of judges. At the Demo Day in Hyderabad\
+ , you and your team will pitch your startup’s solution. The jury will th
+ en select 20 startups based on each solution’s impact\, scalability\, an
+ d readiness for on-ground implementation. Event Details Date: 6th January 
+ 2027\; Wednesday Venue: Assembly Hall\, College of Engineering\, Osmania U
+ niversity\, Amberpet (Jamia Osmania)\, Hyderabad\, Telangana - 5000 https:
+ //luma.com/59vsr5fm
+LOCATION:College of Engineering Osmania University\, College of Engineering
+  Osmania University\, CG49+PCF\, Osmania University Main Rd\, Osmania Univ
+ ersity\, Amberpet\, Hyderabad\, Telangana 500007\, India
+URL:https://luma.com/59vsr5fm
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_759d12a4588b40a0f160@hyderabad-tech-events
+DTSTAMP:20261229T232103Z
+DTSTART:20270106T113000Z
+DTEND:20270106T143000Z
+SUMMARY:The Leadership Table: AI\, Tech & Talent
+DESCRIPTION:Kick off 2027 with an exclusive leadership roundtable bringing 
+ together Hyderabad’s technology\, AI and talent acquisition leaders. Hos
+ ted by Sathish Rama\, Founder of VibeLevel.ai and former Generative AI lea
+ der at PayPal \, who recently returned to India after two decades in the U
+ S\, this gathering offers an opportunity to exchange global perspectives\,
+  explore the evolving AI landscape and discuss what it takes to build AI-n
+ ative engineering teams in 2027. Expect candid conversations\, fresh persp
+ ectives and meaningful networking over light refreshments\, snacks and bev
+ erages. 📅 6 January 2027 | 5-8 PM 📍 Avasa Hotel\, HITEC City\, Hyder
+ abad A curated gathering of 15 industry leaders. Complimentary participati
+ on\, by invitation only. https://luma.com/skmmelnz
+LOCATION:HITEC City\, Hyderabad\, India
+URL:https://luma.com/skmmelnz
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_28d77649b94b71fbfdc6@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270106T180000Z
+DTEND:20270106T190000Z
+SUMMARY:Become an AI Builder in 2027: Inside the ODSC AI Accelerator
+DESCRIPTION:**JOINING LINK - [https://streamyard.com/watch/vAmAydUjpY6K](ht
+ tps://streamyard.com/watch/vAmAydUjpY6K)****A free\, live preview of the O
+ DSC AI Accelerator: the six-week cohort that takes you from using AI to bu
+ ilding it.**The next wave of AI adoption is about more than using AI tools
+ . It’s about building AI applications\, agents\, and automated workflows
+  that solve real-world problems. But as AI coding agents\, LLMs\, and deve
+ lopment frameworks rapidly evolve\, **which skills should you invest in**?
+ In this free webinar\, we’ll explore the essential skills for becoming a
+ n AI builder in 2027\, from AI-assisted software development and context e
+ ngineering to building autonomous agents and deploying AI systems in real-
+ world environments.We’ll also introduce **Forward Deployed AI Engineerin
+ g**\, an increasingly important discipline focused on taking AI systems fr
+ om prototype to production within organizations.Through practical examples
+  and a live demonstration\, we’ll show how these technologies and https:
+ //meetup.com/odsc-hyderabad-data-science/events/317671311/
+LOCATION:Online event
+URL:https://meetup.com/odsc-hyderabad-data-science/events/317671311/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_47030122270aaadc07d9@hyderabad-tech-events
+DTSTAMP:20261228T220250Z
+DTSTART:20270107T123000Z
+DTEND:20270107T130000Z
+SUMMARY:Super Intelligence Creators Circle Hyderabad (Online)
+DESCRIPTION:Join the call: https://meet.google.com/qdg-hffa-itr Making vide
+ os\, films\, games\, images\, music\, apps or robots with AI? Join creator
+ s from Hyderabad and around the world for a free\, live online sync-up. Th
+ is is an online event. It takes place live in our Discord community. Join 
+ here: https://discord.gg/Ybj9HMe4Y and join our WhatsApp Group: https://ch
+ at.whatsapp.com/HFU61CRJyw8C267yxcf4Ga Hosted by Ilai Bachrach\, AI expert
+  and former Deloitte consultant\, with influential guests from the AI worl
+ d. What happens (30 minutes): intros\, show & tell from creators\, the new
+ est AI tools and workflows\, ideas and work exchange (collaborations\, who
+ 's hiring\, who's for hire)\, and an open discussion on the future of AI: 
+ abundance\, meaning and purpose. When: Thursday 7 Jan 2027\, 18:00 (Hydera
+ bad time). Free. https://luma.com/daaj9ui6
+LOCATION:
+URL:https://luma.com/daaj9ui6
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_b98dd039cb31f8ddf4d6@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270107T160000Z
+DTEND:20270107T170000Z
+SUMMARY:Kong Konnect 2027: Platform Roadmap & Vision
+DESCRIPTION:AI is moving out of pilots and into production. That shift rais
+ es the questions leaders care about most: What does it cost? Who controls 
+ it? How fast can we ship?In this webinar\, Kong product leaders share the 
+ Kong Konnect vision for 2027. You’ll see how one AI Connectivity Platfor
+ m helps enterprises scale APIs\, models\, agents\, and events without scal
+ ing risk or spend.We’ll start with what’s already live: AI Cost Manage
+ ment\, Token Vault for Kong Identity\, and Kong Catalog. Then we’ll show
+  how the roadmap builds on that foundation to give finance\, security\, an
+ d platform teams a shared view of every connection.Governing traffic at th
+ e infrastructure layer removes duplicated effort across teams and shortens
+  time to market for new digital products. You’ll learn how Konnect’s 2
+ 027 direction ties AI and API investments to measurable business outcomes.
+  We’ll also show how AI Cost Management and metering make agent and mode
+ l spend visible and easy to defend.Whether you’re consolidating legacy  
+ https://meetup.com/kong-hyderabad/events/317749512/
+LOCATION:Online event
+URL:https://meetup.com/kong-hyderabad/events/317749512/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_9a5845cb3858004e6219@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270108T010000Z
+DTEND:20270108T030000Z
+SUMMARY:Find a Cofounder\, Help or Join a Tech Startup
+DESCRIPTION:**Welcome to Startup Oasis in collaboration with Founder Instit
+ ute!**We've made it to the **Champions League Grand Final**! In this speci
+ fic meeting\, we are featuring the founders who were voted the winners fro
+ m our Division Championships. Everything else will function the same as ou
+ r regular virtual event.If you are a startup founder\, developer\, UX desi
+ gner\, marketer\, or anyone else in the tech ecosystem looking to start\, 
+ join\, or help a tech startup\, this event is for you!Startup founders pit
+ ch their business or idea to the audience like on Shark Tank. The audience
+  votes on a winner\, then the founders get their own breakout room to cont
+ inue building\, workshopping\, and/or onboarding the startup with attendee
+ s like a hackathon.The official registration page is [here](https://luma.c
+ om/52kr90y4).(Stay inside the Startup Oasis by joining the [newsletter](ht
+ tps://mailchi.mp/startupoasis/fimeetups)!)This is a brand-new type of stru
+ cture that has never existed before\, and there is so much di https://meet
+ up.com/hyderabad-startup-founder-101/events/317827919
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-startup-founder-101/events/317827919
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_e8a6dc31fd6f6cce3e14@hyderabad-tech-events
+DTSTAMP:20261229T012320Z
+DTSTART:20270109T023000Z
+SUMMARY:SOZO
+DESCRIPTION:Qualify online. Get the challenge on the day. Build a mobile ap
+ p in 8 hours. Honda Digital Innovation India (HDII) is a wholly owned subs
+ idiary of Honda Motor Co.\, Ltd.\, established to drive digital innovation
+  and create new mobility experiences for customers in India. The company f
+ ocuses on leveraging technology\, data and AI to develop customer-centric 
+ digital solutions\, strengthen connected mobility services and build innov
+ ative solutions for the Indian market. SOZO is a student hackathon by Hond
+ a Digital Innovation India (HDII) \, run with T-Hub. It brings together st
+ udent builders from across India to solve a real problem from Honda. Teams
+  start with an online qualifier on Unstop. The top 25 then head to IIT Hyd
+ erabad on 9 January 2027 to build a working mobile app prototype in 8 hour
+ s and present it to Honda's Leadership team. Eligibility Open to pre-final
+  and final year college students from across India. Register in a team of 
+ 3. Members can be from different colleges. One person  https://unstop.com/
+ hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353
+LOCATION:IIT Hyderabad\, IIT Hyderabad\, Hyderabad
+URL:https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-p
+ rivate-ltd-1883353
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_d2c055cbabdb66f86851@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270109T040000Z
+DTEND:20270109T070000Z
+SUMMARY:DevDay: Teaching Architecture to AI Agents
+DESCRIPTION:**Your Agent’s Build Is Green. Is Your Architecture?****Impor
+ tant: Registration Required**Participants must register through the **[eve
+ nt registration link](https://sahaj.ai/events/teaching-architecture-to-ai-
+ agents/?utm_source=luma)**.Shortlisted participants will receive confirmat
+ ion a few days before the event. Seats are limited\, so we recommend regis
+ tering early.**Note**: Meet-up emails are not the final confirmations.**Ab
+ out the Event****AI agents can write code\, pass tests and even satisfy ar
+ chitectural checks. But can they make architectural decisions you’d be w
+ illing to defend in production?**As coding agents take on more implementat
+ ion\, engineers are increasingly responsible for defining constraints\, ma
+ king trade-offs and preserving the integrity of the systems being built.Bu
+ t agents can follow architectural rules - and sometimes find ways around t
+ hem.In this **hands-on\, collaborative workshop**\, you'll work with a cod
+ ing agent to build and evolve a small event-driven system.  https://meetup
+ .com/devday_hyderabad/events/316015035/
+LOCATION:Sahaj Software\, 13th floor\, Unit 1306\, Sky city building\, Rahm
+ at Gulshan Colony\, P Janardhan Reddy Nagar\, Gachibowli\, Hyderabad\, Tel
+ angana 50003
+URL:https://meetup.com/devday_hyderabad/events/316015035/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_7ef523807a924a4c238f@hyderabad-tech-events
+DTSTAMP:20261229T232132Z
+DTSTART:20270109T050000Z
+DTEND:20270109T080000Z
+SUMMARY:GLOBAL STARTUPS CLUB | STARTUP NETWORKING HYDERABAD | 9 JANUARY 202
+ 7
+DESCRIPTION:Innovate. Network. Excute. https://eventbrite.com/e/global-star
+ tups-club-startup-networking-hyderabad-9-january-2027-tickets-200814131272
+ 4
+LOCATION:The Headquarters Orbit\, Plot No. 30/C\, Knowledge City Road\, Sil
+ pa Gram Craft Village\, Serilingampally\, Hyderabad\, Telangana 500019\, I
+ ndia\, The Headquarters Orbit\, Plot No. 30/C\, Knowledge City Road\, Silp
+ a Gram Craft Village\, Serilingampally\, Hyderabad\, Telangana 500019\, In
+ dia\, 500001\, IN
+URL:https://eventbrite.com/e/global-startups-club-startup-networking-hydera
+ bad-9-january-2027-tickets-2008141312724
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_0af418e343ceb82e28e7@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270109T050000Z
+DTEND:20270109T060000Z
+SUMMARY:Nutanix User Group India | Community Meetup #2
+DESCRIPTION:Welcome to the second gathering of **Nutanix User Group India -
+  Hyderabad!**As enterprise IT continues to evolve\, understanding modern i
+ nfrastructure is becoming increasingly important. From traditional data ce
+ ntres to hyperconverged infrastructure\, hybrid cloud\, Kubernetes and AI-
+ ready platforms\, the way organisations build and manage IT is changing.Fo
+ llowing our first community gathering\, we're bringing together Nutanix en
+ thusiasts\, infrastructure architects\, system administrators\, virtualiza
+ tion professionals\, cloud engineers\, IT leaders and technology enthusias
+ ts for another evening of learning\, knowledge sharing and networking.Whet
+ her you're already working with Nutanix\, exploring Hyperconverged Infrast
+ ructure (HCI)\, transitioning from VMware or simply curious about modern d
+ ata centre technologies\, this meetup is for you.**What We'll Explore This
+  Time**Our second meetup will focus on understanding the building blocks o
+ f Nutanix and how they come together to power modern enterprise https://me
+ etup.com/nutanix-user-group-india/events/317819102/
+LOCATION:siliconops.ai\, 4th Floor\, Bhavya Sree building\, Jayabheri Pine 
+ Valley\, Gachibowli\, Hyderabad\, Telangana 500032\, India
+URL:https://meetup.com/nutanix-user-group-india/events/317819102/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_7f3734912fbc4f047429@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270109T063000Z
+DTEND:20270109T080000Z
+SUMMARY:Primewise Founders Club National Networking Event- Hyderabad (Onlin
+ e)
+DESCRIPTION:**Primewise Founders Club \\| Founder National Networking Event
+ **Join an exclusive national networking session with **25-40 carefully sel
+ ected founders and investors** who are actively building\, hiring\, invest
+ ing\, collaborating\, and looking for meaningful business connections.**Da
+ te:** 9th Jan 2027**Time:** 12:00 PM - 1:30 PM IST**Format:** Online- Zoom
+ **Seats are limited.** While 150+ founders typically register\, only a sel
+ ect group receives the final invite to ensure high-quality interactions.**
+ Important****Meetup registration alone does not confirm your seat.**To rec
+ eive your final event invite\, **you must complete the confirmation form f
+ irst before registering.****Form link:** [https://thepfclub.com/neindia/](
+ https://thepfclub.com/neindia/)Over the years\, **Primewise Founders Club 
+ has grown to 4\,000+ founders across 30 countries** and facilitated **10\,
+ 000+ founder and investor meetings**\, leading to partnerships\, clients\,
+  referrals\, collaborations\, investor introductions\, and long-t https://
+ meetup.com/primewise-founders-club-hyderabad/events/317249629/
+LOCATION:
+URL:https://meetup.com/primewise-founders-club-hyderabad/events/317249629/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_c51e71c2ee49a77d5b0b@hyderabad-tech-events
+DTSTAMP:20261228T220251Z
+DTSTART:20270109T083000Z
+DTEND:20270109T123000Z
+SUMMARY:Codex Community Workshop - Hyderabad: Problem First\, Code Last
+DESCRIPTION:This is a community-organised event\, not an official OpenAI ev
+ ent. AI can now write code in minutes. The hard part is knowing what to bu
+ ild. In this hands-on workshop\, you practise finding the real problem beh
+ ind a vague request\, and then you build the first version with Codex. Hos
+ ted by Ravi Kiran \, OpenAI Codex Ambassador \, Hyderabad. What you take a
+ way A simple way to find the real problem before you write code: who it is
+  for\, what is broken\, and how you will know it works. A one-page brief a
+ nd a spec with acceptance checks\, written by you. A working first version
+ \, built with Codex in one afternoon. A free Codex skill you can keep usin
+ g at work to practise this. How it works You pick any business\, for examp
+ le\, a clinic\, a shop or a restaurant service. Codex plays the owner. The
+  owner asks for the wrong thing and pushes back hard. You ask questions un
+ til you find what they really need. Then you write the spec and build it w
+ ith Codex. You work on your own\, at your own pace\, with helpe https://lu
+ ma.com/ayw5vc96
+LOCATION:Madhura Nagar Colony\, Rai Durg\, India
+URL:https://luma.com/ayw5vc96
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_829a055903564a1d7dbe@hyderabad-tech-events
+DTSTAMP:20261229T232156Z
+DTSTART:20270109T093000Z
+DTEND:20270109T113000Z
+SUMMARY:AI Marketing Circle - 4th Edition
+DESCRIPTION:**Peer Learning Meetup:** Join fellow digital marketers\, SEO p
+ rofessionals\, content creators and founders for a collaborative AI market
+ ing meetup.Explore practical AI-powered marketing solutions\, work in smal
+ l groups\, exchange ideas and learn from other marketing professionals.**W
+ hat to Expect*** AI-powered marketing strategy* Social media content plann
+ ing and creation* SEO & GEO content ideas* Customer acquisition and retent
+ ion strategies* Networking and knowledge sharing**Registration:**[https://
+ go.allevents.in/ai-marketing-meetup](https://go.allevents.in/ai-marketing-
+ meetup)Limited seats available. Laptop recommended. https://meetup.com/ido
+ neseo/events/317943425/
+LOCATION:CloudMellow\, 5th Floor\, Sy\, 86\, Bhavani Brij\, D/8/A\, Vittal 
+ Rao Nagar Rd\, Vittal Rao Nagar\, Madhapur\, Hyderabad\, Telangana 500081\
+ , India
+URL:https://meetup.com/idoneseo/events/317943425/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_1434959a69bd07d440ce@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Jan 13 - Physical AI Meetup: General Purpose Robots
+DESCRIPTION:Join us for the Physical AI\, ML and Computer Vision Meetup ser
+ ies focused on robotics use cases. This session looks at how robots are le
+ arning to take on many jobs\, and what the field can learn from robots alr
+ eady doing one job well.**Date\, Time and Location**Jan 13\, 20279:00 AM -
+  11:00 AM PSTOnline. **[Register for the Zoom!](https://voxel51.com/events
+ /physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-
+ 13-2027)****The Robot Hit Its Target and the Line Still Came In Short: Wha
+ t Decides Whether a Picking Robot Passes Acceptance**AI picking robots in 
+ live grocery warehouses now regularly beat their own pick-rate targets\, a
+ nd the line can still come in short. In this talk I share what I learned g
+ etting vision-guided picking stations through customer acceptance tests: w
+ hy a 95% per-item scan rate means only about 77% of five-item orders go th
+ rough untouched\, how to find the one step that actually limits the line\,
+  and why the way totes are filled upstream shows up late https://meetup.co
+ m/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/31775029
+ 2
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-me
+ etup/events/317750292
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_84ef946c8d12fe1ad2ca@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270114T160000Z
+DTEND:20270114T170000Z
+SUMMARY:Simplifying and securing Agent Identity with an AI Gateway
+DESCRIPTION:Every AI agent your team ships needs credentials to reach model
+ s\, tools\, and other agents. When each team handles that alone\, secrets 
+ get hard-coded into agent code\, access sprawls\, and nobody can say which
+  agent did what. For CTOs and security leaders\, that gap creates real bus
+ iness risk across security\, compliance\, and audit.In this webinar\, we m
+ ake the case for treating agents as non-human identities with scoped\, sho
+ rt-lived\, and auditable credentials. We’ll explore how you can leverage
+  existing user identities from your existing corporate IdP\, agent identit
+ ies from agent registry or platform of choice\, and leverage Gateways to b
+ oth simplify development and limit the risk of stolen credentials. You’l
+ l also see why enforcing credentials at the gateway beats every team build
+ ing its own approach.Kong governs connections at the traffic layer\, so po
+ licy lives in the infrastructure instead of inside every agent. One contro
+ l plane covers LLM\, MCP\, and agent-to-agent (A2A) traffic. Security http
+ s://meetup.com/kong-hyderabad/events/317834935
+LOCATION:Online event
+URL:https://meetup.com/kong-hyderabad/events/317834935
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_4de783674275c0a4e608@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270114T170000Z
+DTEND:20270114T190000Z
+SUMMARY:Jan 14 - MCP\, Agents and Skills Meetup
+DESCRIPTION:Join our virtual meetup to hear talks from experts on cutting-e
+ dge topics across AI\, ML\, and computer vision.**Date\, Time and Location
+ **Jan 14\, 20279:00 AM - 11:00 AM PSTOnline. **[Register for the Zoom!](ht
+ tps://voxel51.com/events/mcp-agents-skills-meetup-january-14-2027)****From
+  Demo to Production: Testing\, Scaling and Securing AI Agents with Spring 
+ AI**Your agent works perfectly in the demo. Then in production it gives a 
+ wrong answer and nobody can tell why\, token costs spike\, it slows to a c
+ rawl under load\, and it calls a tool the user was never allowed to use. B
+ uilding an agent is the easy part\; the real work is running it like any o
+ ther production service: tested\, observable\, scalable and secure.Spring 
+ AI lets you do that with the Spring idioms and tooling you already know. T
+ his code-first session grows one example step by step. We start with a sim
+ ple ChatClient\, add advisors\, memory and RAG\, comparing the options Spr
+ ing AI offers for each\, and then let the agent act through tool https://m
+ eetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/
+ 317403964
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-me
+ etup/events/317403964
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_d833297ffd3574ce3f60@hyderabad-tech-events
+DTSTAMP:20261229T232156Z
+DTSTART:20270115T123000Z
+DTEND:20270115T143000Z
+SUMMARY:Founder Night Out: Meet Hyderabad's AI Founders\, Investors and Ope
+ rators
+DESCRIPTION:**Important:** To reserve your spot and receive the venue addre
+ ss once confirmed\, register on the official event page: https://fi.co/e/4
+ 07498/meetupSkip another webinar and spend an evening talking face to face
+  with the AI founders\, investors and operators actually building startups
+  in Hyderabad.Founder Night Out Hyderabad brings local builders into one r
+ oom with no stage\, no slides and no formal panel. We start with a short w
+ elcome and structured introductions so nobody is left standing alone\, and
+  then open the floor for real startup networking. Founders at every stage 
+ will be in the room alongside local investors (with no pressure to pitch) 
+ and operators who can help you move forward.Hosted by Sujit Jagirdar\, Dir
+ ector of Founder Institute Hyderabad and former CEO and CIO of T-Hub. Brin
+ g what you are working on and what you are stuck on.**Who you'll meet*** S
+ ujit Jagirdar\, Director and Chapter Leader\, Founder Institute Hyderabad*
+  AI and tech founders at every stage building in and aro https://meetup.co
+ m/hyderabad-startup-founder-101/events/317930960
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-startup-founder-101/events/317930960
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_3d251b2da7c8cb9d7cc3@hyderabad-tech-events
+DTSTAMP:20261229T014155Z
+DTSTART:20270116T043000Z
+DTEND:20270116T103000Z
+SUMMARY:Apache Iceberg Meetup HYD
+DESCRIPTION:Getting data into an Iceberg table is one thing. Keeping it fre
+ sh\, fast to query\, and reliable as it grows is where the real work begin
+ s. Join OLake and Hyderabad’s data community for a meetup on running Apa
+ che Iceberg in production. We’ll talk about what happens after the first
+  load: how database changes reach your tables\, why small files pile up\, 
+ and what to watch for when different engines query the same data. Whether 
+ you’re running Iceberg today or deciding where it fits in your stack\, b
+ ring a question\, a problem you’re working through\, or a lesson worth s
+ haring. RSVP to join us in Hyderabad. 🎤 Call for talks is open Want to 
+ speak? We have 3 community slots (15 min each: 12 min talk + 3 min Q&A). W
+ e're looking for real stories from people building data platforms: Apache 
+ Iceberg in production\, lakehouse design\, CDC and ingestion\, streaming\,
+  query engines\, cost and performance lessons\, migrations\, what broke an
+ d how you fixed it. No product pitches. In person only\, and we can't cove
+ r https://luma.com/olake-iceberg-hyd
+LOCATION:Microsoft India\, ISB Rd\, Gachibowli\, Hyderabad\, Telangana 5000
+ 32\, India
+URL:https://luma.com/olake-iceberg-hyd
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_8e99100ad5ce0949f37c@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270120T160000Z
+DTEND:20270120T170000Z
+SUMMARY:Blockchain Privacy for Institutions
+DESCRIPTION:When two banks share a blockchain for settlement\, which applic
+ ations can submit a payment\, and who can see the transaction details? We
+ ’ll use that example to introduce Tegaris\, an LF Decentralized Trust La
+ b focused on application privacy for EVM compatible networks. We’ll show
+  how each bank can govern what its applications can do and see\, how an op
+ erator can trace an access decision back to the policy behind it\, and how
+  developers can get involved.Find out more about Tegaris at: [https://gith
+ ub.com/LFDT-tegaris/tegaris](https://github.com/LFDT-tegaris/tegaris)**Zoo
+ m Meeting Link**: [https://zoom.us/my/hyperledger.community.3?pwd=UE90WHhE
+ aHRqOGEyMkV3cldKa2d2dz09](https://zoom.us/my/hyperledger.community.3?pwd=U
+ E90WHhEaHRqOGEyMkV3cldKa2d2dz09)**Please note: This event is being shared 
+ with our entire global community. If you're interested in this content but
+  can't attend the event live\, feel free to sign up and we will send you a
+  link to the recording after the meetup is over.** https://meetup.com/lfdt
+ -hyderabad/events/317704545
+LOCATION:Online event
+URL:https://meetup.com/lfdt-hyderabad/events/317704545
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_51155ef0a1b1a530fc10@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270121T170000Z
+DTEND:20270121T180000Z
+SUMMARY:Post Quantum Cryptography Learning Group: Kickoff
+DESCRIPTION:A learning group for post quantum cryptography (PQC)\, quantum 
+ threat analysis and PQC migrations.During the year we will systematically 
+ explore different aspects of post quantum cryptography and quantum threats
+  and post quantum migrations.Coordination of the learning group is in the 
+ discord channel of Linux Foundation Decentralized Trust**In this session\,
+  we will kickoff the learning group.****Zoom Meeting link:** [https://zoom
+ .us/my/hyperledger.community.3?pwd=UE90WHhEaHRqOGEyMkV3cldKa2d2dz09](https
+ ://zoom.us/my/hyperledger.community.3?pwd=UE90WHhEaHRqOGEyMkV3cldKa2d2dz09
+ )**Please note: This event is being shared with our entire global communit
+ y. If you're interested in this content but can't attend the event live\, 
+ feel free to sign up and we will send you a link to the recording after th
+ e meetup is over.** https://meetup.com/lfdt-hyderabad/events/317840870
+LOCATION:Online event
+URL:https://meetup.com/lfdt-hyderabad/events/317840870
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_de5aaec735b9dc87f637@hyderabad-tech-events
+DTSTAMP:20261229T232145Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:Hack Your Path 8.0
+DESCRIPTION:Hack Your Path 8.0 - 24-Hour National Level Hackathon The HITAM
+  Hackathon Club (HHC) proudly presents Hack Your Path 8.0 \, the eighth ed
+ ition of HITAM's flagship annual hackathon. Hack Your Path 8.0 is a 24-hou
+ r innovation and problem-solving event that brings together undergraduate 
+ students\, developers\, designers\, and aspiring innovators to build techn
+ ology-driven solutions to real-world challenges. Participants will get the
+  opportunity to collaborate\, brainstorm ideas\, develop working prototype
+ s\, and present their solutions to an expert judging panel. What to Expect
+ ? 24-Hour Hackathon: An intensive building experience focused on innovatio
+ n and problem-solving. Industry Mentorship: One-on-one guidance from domai
+ n experts and regular technical checkpoints. Real-World Challenges: Work o
+ n practical problems and develop meaningful solutions. Pitching Opportunit
+ ies: Present your prototype through an 8-10 slide presentation to an exper
+ t panel. Networking: Connect with industry professionals https://unstop.co
+ m/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-manag
+ ement-hitm-hyderabad-1899191
+LOCATION:Hyderabad Institute of Technology and Management\, Hyderabad Insti
+ tute of Technology and Management\, Basuragadi Village\, Hyderabad\, Telan
+ gana\, Medchal\, India
+URL:https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-
+ technology-and-management-hitm-hyderabad-1899191
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_dba9119a5490f3366e4f@hyderabad-tech-events
+DTSTAMP:20261229T014236Z
+DTSTART:20270126T160000Z
+DTEND:20270126T170000Z
+SUMMARY:Who Governs Blockchains? A Five-Stage Analysis of Bitcoin\, Ethereu
+ m and Cardano
+DESCRIPTION:When people talk about decentralisation in blockchains\, they u
+ sually mean who mines or validates blocks. A less-asked question is who de
+ cides how the rules change. In Bitcoin\, Ethereum and Cardano\, protocol c
+ hanges go through improvement proposals (BIPs\, EIPs and CIPs)\, and most 
+ of the decision-making happens in off-chain discussions on forums\, mailin
+ g lists and GitHub rather than through formal votes.In this talk\, Wenrui 
+ Zuo (University of Edinburgh) will share findings from the Blockchain Dece
+ ntralisation Index (BDI). She will follow proposals in all three ecosystem
+ s through five stages\, from the first idea to the final outcome\, and loo
+ k at who takes part at each stage\, how much a small group of core contrib
+ utors shapes the outcome\, and what happens to the discussion when those p
+ eople step away. Along the way\, she will show network maps of the discuss
+ ions in each community to make these patterns visible.The session will als
+ o introduce the EDI dashboard\, the Edinburgh rollout of BDI.  https://mee
+ tup.com/lfdt-hyderabad/events/317415647
+LOCATION:Online event
+URL:https://meetup.com/lfdt-hyderabad/events/317415647
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_181a4ae90d604c4f2b66@hyderabad-tech-events
+DTSTAMP:20261229T020901Z
+DTSTART:20270402T043000Z
+DTEND:20270402T123000Z
+SUMMARY:Leaf Tech Expo
+DESCRIPTION:Is a key meeting point between international technologies and l
+ ocal markets\, supporting industry development and the adoption https://ev
+ entbrite.com/e/leaf-tech-expo-tickets-1988466153794
+LOCATION:HITEX EXHIBITION CENTER\, HITEX EXHIBITION CENTER\, Hyderabad\, TS
+  500084\, TS\, IN
+URL:https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_d1b95cf5d4276d2b9a1a@hyderabad-tech-events
+DTSTAMP:20261229T023132Z
+DTSTART:20270512T123000Z
+DTEND:20270512T143000Z
+SUMMARY:Women in Tech Hyderabad - OutGeekWomen
+DESCRIPTION:All the badass women in tech\, are you in? #outgeekwomen #women
+ intech https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-ticke
+ ts-1330296746379
+LOCATION:Hyderabad\, TBA\, Hyderabad\, TS TBA\, TS\, IN
+URL:https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1
+ 330296746379
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_8b7f181e274c198a8864@hyderabad-tech-events
+DTSTAMP:20261229T020902Z
+DTSTART:20271031T123000Z
+DTEND:20271031T143000Z
+SUMMARY:Spider Notebook AI Meetup - Hyderabad
+DESCRIPTION:Come hang out and dive into all things Spider Notebook and AI w
+ ith fellow tech enthusiasts! https://eventbrite.com/e/spider-notebook-ai-m
+ eetup-hyderabad-tickets-1994280429449
+LOCATION:Syncpedia Technologies Private Limited\, 4th floor\, Plot No. 852 
+ & 853\, Road no 45\, 100 Feet Rd\, beside Power Substation\, Madhapur\, Te
+ langana 500081\, Floor 2\, Hyderabad\, Telangana 500041\, Telangana\, IN
+URL:https://eventbrite.com/e/spider-notebook-ai-meetup-hyderabad-tickets-19
+ 94280429449
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_cd5767085ed824bdada0@hyderabad-tech-events
+DTSTAMP:20261228T220253Z
+DTSTART:20271119T093000Z
+DTEND:20271119T123000Z
+SUMMARY:Global CXO Awards 2027 - A Global Celebration of Leadership Excelle
+ nce | Entrepreneurs\, Founders & CXOs
+DESCRIPTION:Global CXO Awards 2027 - A Global Celebration of Leadership Exc
+ ellence | Entrepreneurs\, Founders & CXOs 🏆 Nominations Now Open | Hyde
+ rabad Edition 2027 Following the success of the Global CXO Awards 2026 \, 
+ held at T-Hub\, Hyderabad\, we are proud to announce the Global CXO Awards
+  2027 \, bringing together exceptional entrepreneurs\, startup founders\, 
+ CEOs\, CXOs\, GCC leaders\, investors\, and global business visionaries. O
+ rganized by CXO Magazine | CXO Inc \, this leadership celebration recogniz
+ es individuals driving innovation\, business transformation\, entrepreneur
+ ship\, technology advancement\, and measurable impact across industries. T
+ he 2026 edition brought together senior executives\, founders\, technology
+  leaders\, and business decision-makers for an evening of recognition\, th
+ ought-provoking leadership discussions\, and high-value professional netwo
+ rking. In 2027\, we return with a bigger vision\, stronger global connecti
+ ons\, and new opportunities for leadership recognition. 📅 Event Details
+  Date https://luma.com/sntxhh0g
+LOCATION:T-Hub\, T-Hub\, Plot No 1/C\, Sy No 83/1\, Raidurgam\, Knowledge C
+ ity Rd\, panmaktha\, Madhapur\, Hyderabad\, Serilingampalle (M)\, Telangan
+ a 500032\, India
+URL:https://luma.com/sntxhh0g
+END:VEVENT
+END:VCALENDAR

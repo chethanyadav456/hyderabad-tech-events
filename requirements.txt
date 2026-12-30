@@ -1,6 +1,4 @@
-# requirements.txt
-# Python dependencies for generating README
-
-# None required for basic script
-# Uncomment below if you add link validation or other features:
-# requests>=2.31.0
+requests==2.32.5
+PyYAML==6.0.3
+beautifulsoup4==4.13.5
+pytest==8.4.2
