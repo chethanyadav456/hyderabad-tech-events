@@ -276,6 +276,21 @@ LOCATION:Online event
 URL:https://meetup.com/odsc-hyderabad-data-science/events/317671311/
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_3a7696a455977eb2e895@hyderabad-tech-events
+DTSTAMP:20261230T160804Z
+DTSTART:20270107T043000Z
+DTEND:20270107T103000Z
+SUMMARY:AWS SBG MJCET Core Team Get-Together (Team Only)
+DESCRIPTION:This get-together is exclusively for the core team members of t
+ he AWS Student Builder Group at MJCET. We'll catch up\, talk about AWS\, e
+ xplore how AWS Builder Center can help us learn and build\, and plan how t
+ o promote it across our college. https://meetup.com/aws-sbg-muffakham-jah-
+ college-of-engineering-and-tech/events/318018618
+LOCATION:Muffakam Jah College of Engineering and Technology\, Banjara Hills
+URL:https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tec
+ h/events/318018618
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_47030122270aaadc07d9@hyderabad-tech-events
 DTSTAMP:20261228T220250Z
 DTSTART:20270107T123000Z
@@ -367,6 +382,16 @@ DESCRIPTION:Qualify online. Get the challenge on the day. Build a mobile ap
 LOCATION:IIT Hyderabad\, IIT Hyderabad\, Hyderabad
 URL:https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-p
  rivate-ltd-1883353
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_086f71e8fbacc7158520@hyderabad-tech-events
+DTSTAMP:20261230T160628Z
+DTSTART:20270109T033000Z
+DTEND:20270109T073000Z
+SUMMARY:New TechIndia
+DESCRIPTION:New TechIndia https://luma.com/ityzvj7y
+LOCATION:HUDA Techno Enclave\, Hyderabad\, India
+URL:https://luma.com/ityzvj7y
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_d2c055cbabdb66f86851@hyderabad-tech-events

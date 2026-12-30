@@ -19,9 +19,9 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-30T13:20:13Z`
+Last successful synchronization: `2026-12-30T16:06:08Z`
 
-Tracking **32** upcoming events, including **3** hackathons. Times are shown in IST.
+Tracking **34** upcoming events, including **3** hackathons. Times are shown in IST.
 
 ### Today's Events
 
@@ -63,10 +63,12 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 | 06 Jan 2027, 10:00 AM - 5:30 PM IST | [ISGBB Demo Day](https://luma.com/59vsr5fm) | Startup/Networking | College of Engineering Osmania University | **Free** | Luma | [Register](https://luma.com/59vsr5fm) |
 | 06 Jan 2027, 5:00 PM - 8:00 PM IST | [The Leadership Table: AI, Tech &amp; Talent](https://luma.com/skmmelnz) | AI/ML | HITEC City | **Free** | Luma | [Register](https://luma.com/skmmelnz) |
 | 06 Jan 2027, 11:30 PM IST - 07 Jan 2027, 12:30 AM IST | [Become an AI Builder in 2027: Inside the ODSC AI Accelerator](https://meetup.com/odsc-hyderabad-data-science/events/317671311) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/odsc-hyderabad-data-science/events/317671311) |
+| 07 Jan 2027, 10:00 AM - 4:00 PM IST | [AWS SBG MJCET Core Team Get-Together (Team Only)](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) | Cloud Computing | Muffakam Jah College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) |
 | 07 Jan 2027, 6:00 PM - 6:30 PM IST | [Super Intelligence Creators Circle Hyderabad (Online)](https://luma.com/daaj9ui6) | AI/ML | Online | **Free** | Luma | [Register](https://luma.com/daaj9ui6) |
 | 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
 | 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
 | 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
+| 09 Jan 2027, 9:00 AM - 1:00 PM IST | [New TechIndia](https://luma.com/ityzvj7y) | General Tech | HUDA Techno Enclave | **Free** | Luma | [Register](https://luma.com/ityzvj7y) |
 | 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
 | 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.24 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
 | 09 Jan 2027, 10:30 AM - 11:30 AM IST | [Nutanix User Group India \| Community Meetup #2](https://meetup.com/nutanix-user-group-india/events/317819102) | AI/ML | siliconops.ai | **Free** | Meetup | [Register](https://meetup.com/nutanix-user-group-india/events/317819102) |
@@ -89,7 +91,7 @@ Tracking **32** upcoming events, including **3** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (18), **Luma** (8), **Eventbrite** (4), **Unstop** (3).
+Events are aggregated from **Meetup** (19), **Luma** (9), **Eventbrite** (4), **Unstop** (3).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -219,4 +221,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-30 13:20:13 UTC
+Last updated: 2026-12-30 16:06:08 UTC
