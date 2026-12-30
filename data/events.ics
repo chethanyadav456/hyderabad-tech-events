@@ -4,31 +4,29 @@ PRODID:-//hyderabad-tech-events//events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:evt_065050b95e99dfbbce80@hyderabad-tech-events
-DTSTAMP:20261230T073312Z
-DTSTART:20261229T224900Z
-DTEND:20270106T182900Z
-SUMMARY:Greenko Firm Power Challenge
-DESCRIPTION:Power up your ideas at the Greenko Firm Power Challenge \, pres
- ented by Elan & nVision\, IIT Hyderabad\, in collaboration with Greenko! S
- olar stops at night and wind keeps changing\, but the demand for power nev
- er stops. Design a solar\, wind\, and storage plant that delivers reliable
-  electricity at the lowest cost. Competition Structure The competition con
- sists of two rounds. Round 1 - Elimination (Offline) Date: 9 January The c
- ase study and data will be provided at the venue. Teams will get 2-2.5 hou
- rs to solve the case live. Each team must submit an Excel sheet showing th
- e energy balance and a one-page summary of its design. Round 2 - Grand Fin
- ale (Offline) Date: 9 January The jury will shortlist teams for the final 
- round based on their Round 1 submissions. Shortlisted teams will revise th
- eir designs within 1 hour to address a surprise change. Each team will del
- iver a 5-minute pitch\, followed by 3 minutes of questions from the jury. 
- Eligibility and Team Details Open to students from any r https://unstop.co
- m/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderaba
- d-1895324
-LOCATION:Indian Institute Of Technology\, Indian Institute Of Technology\, 
- Hyderabad\, Sangareddi\, Telangana\, India
-URL:https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvisi
- on-2027-iit-hyderabad-1895324
+UID:evt_57da0f695326d504b8dd@hyderabad-tech-events
+DTSTAMP:20261230T191543Z
+DTSTART:20261125T183000Z
+DTEND:20270217T182900Z
+SUMMARY:Build Your Bharat
+DESCRIPTION:Build Your Bharat is a pan-India initiative by Next Bharat Vent
+ ures . It encourages students to identify real-world challenges faced by c
+ ommunities across India and build innovative\, scalable solutions through 
+ impact entrepreneurship. List of eligible institutes along with their time
+ line Institute Submission deadline Apply here Talk date Hackathon day BITS
+  Hyderabad 12-Jan-27 Apply here 09-Jan-27 23-Jan-27 IIM Lucknow 16-Jan-27 
+ Apply here 26-Nov-26 30-Jan-27 IIT Madras 24-Jan-27 Apply here 24-Jan-27 0
+ 6-Feb-27 TISS Mumbai 16-Jan-27 Apply here 22-Jan-27 09-Feb-27 IIT Bombay 3
+ 1-Jan-27 Apply here 23-Jan-27 13-Feb-27 AIIMS Delhi 20-Jan-27 Apply here 1
+ 7-Jan-27 16-Feb-27 IIT Gandhinagar 17-Feb-27 Apply here 11-Feb-27 27-Feb-2
+ 7 Build Your Bharat Hackathon The Build Your Bharat Launchpad is a two-par
+ t series: Founder's Talk on campus on building for impact 8-Hour Hackathon
+  on a separate day Focus Areas Agriculture: Increasing farmer's income. Mi
+ grant Livelihoods: Improving the livelihoods of gi https://unstop.com/hack
+ athons/build-your-bharat-hackathon-next-bharat-ventures-1853486
+LOCATION:Next Bharat Ventures\, Next Bharat Ventures
+URL:https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-v
+ entures-1853486
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_bd16259b7f46b1afc110@hyderabad-tech-events
@@ -384,8 +382,35 @@ URL:https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-p
  rivate-ltd-1883353
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_065050b95e99dfbbce80@hyderabad-tech-events
+DTSTAMP:20261230T191544Z
+DTSTART:20270109T033000Z
+DTEND:20270109T113000Z
+SUMMARY:Greenko Firm Power Challenge
+DESCRIPTION:Power up your ideas at the Greenko Firm Power Challenge \, pres
+ ented by Elan & nVision\, IIT Hyderabad\, in collaboration with Greenko! S
+ olar stops at night and wind keeps changing\, but the demand for power nev
+ er stops. Design a solar\, wind\, and storage plant that delivers reliable
+  electricity at the lowest cost. Competition Structure The competition con
+ sists of two rounds. Round 1 - Elimination (Offline) Date: 9 January The c
+ ase study and data will be provided at the venue. Teams will get 2-2.5 hou
+ rs to solve the case live. Each team must submit an Excel sheet showing th
+ e energy balance and a one-page summary of its design. Round 2 - Grand Fin
+ ale (Offline) Date: 9 January The jury will shortlist teams for the final 
+ round based on their Round 1 submissions. Shortlisted teams will revise th
+ eir designs within 1 hour to address a surprise change. Each team will del
+ iver a 5-minute pitch\, followed by 3 minutes of questions from the jury. 
+ Eligibility and Team Details Open to students from any r https://unstop.co
+ m/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderaba
+ d-1895324
+LOCATION:Indian Institute Of Technology\, Indian Institute Of Technology\, 
+ Hyderabad\, Sangareddi\, Telangana\, India
+URL:https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvisi
+ on-2027-iit-hyderabad-1895324
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_086f71e8fbacc7158520@hyderabad-tech-events
-DTSTAMP:20261230T160628Z
+DTSTAMP:20261230T191524Z
 DTSTART:20270109T033000Z
 DTEND:20270109T073000Z
 SUMMARY:New TechIndia

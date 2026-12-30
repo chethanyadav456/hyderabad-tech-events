@@ -19,21 +19,22 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-30T16:06:08Z`
+Last successful synchronization: `2026-12-30T19:15:05Z`
 
-Tracking **34** upcoming events, including **3** hackathons. Times are shown in IST.
+Tracking **35** upcoming events, including **4** hackathons. Times are shown in IST.
 
 ### Today's Events
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 Dec 2026, 4:19 AM IST - 06 Jan 2027, 11:59 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
+| 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
+| 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 
 ### This Week
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 Dec 2026, 4:19 AM IST - 06 Jan 2027, 11:59 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
+| 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
 | 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 | 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
@@ -41,11 +42,13 @@ Tracking **34** upcoming events, including **3** hackathons. Times are shown in 
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
 | 06 Jan 2027, 10:00 AM - 5:30 PM IST | [ISGBB Demo Day](https://luma.com/59vsr5fm) | Startup/Networking | College of Engineering Osmania University | **Free** | Luma | [Register](https://luma.com/59vsr5fm) |
 | 06 Jan 2027, 5:00 PM - 8:00 PM IST | [The Leadership Table: AI, Tech &amp; Talent](https://luma.com/skmmelnz) | AI/ML | HITEC City | **Free** | Luma | [Register](https://luma.com/skmmelnz) |
+| 06 Jan 2027, 11:30 PM IST - 07 Jan 2027, 12:30 AM IST | [Become an AI Builder in 2027: Inside the ODSC AI Accelerator](https://meetup.com/odsc-hyderabad-data-science/events/317671311) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/odsc-hyderabad-data-science/events/317671311) |
 
 ### Upcoming Hackathons
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
+| 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
 | 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
 | 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
 | 22 Jan 2027 - 23 Jan 2027, time TBA | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Hackathon | Hyderabad Institute of Technology and Management | **Free** | Unstop | [Register](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) |
@@ -54,7 +57,7 @@ Tracking **34** upcoming events, including **3** hackathons. Times are shown in 
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 Dec 2026, 4:19 AM IST - 06 Jan 2027, 11:59 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
+| 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
 | 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 | 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
@@ -68,6 +71,7 @@ Tracking **34** upcoming events, including **3** hackathons. Times are shown in 
 | 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
 | 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
 | 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
+| 09 Jan 2027, 9:00 AM - 5:00 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
 | 09 Jan 2027, 9:00 AM - 1:00 PM IST | [New TechIndia](https://luma.com/ityzvj7y) | General Tech | HUDA Techno Enclave | **Free** | Luma | [Register](https://luma.com/ityzvj7y) |
 | 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
 | 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.24 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
@@ -91,7 +95,7 @@ Tracking **34** upcoming events, including **3** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (9), **Eventbrite** (4), **Unstop** (3).
+Events are aggregated from **Meetup** (19), **Luma** (9), **Eventbrite** (4), **Unstop** (4).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -221,4 +225,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-30 16:06:08 UTC
+Last updated: 2026-12-30 19:15:05 UTC
