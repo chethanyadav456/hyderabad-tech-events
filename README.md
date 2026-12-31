@@ -19,15 +19,16 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-31T16:04:05Z`
+Last successful synchronization: `2026-12-31T19:06:21Z`
 
-Tracking **37** upcoming events, including **4** hackathons. Times are shown in IST.
+Tracking **39** upcoming events, including **4** hackathons. Times are shown in IST.
 
 ### Today's Events
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
+| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 
 ### This Week
 
@@ -77,7 +78,7 @@ Tracking **37** upcoming events, including **4** hackathons. Times are shown in 
 | 09 Jan 2027, 9:00 AM - 1:00 PM IST | [New TechIndia](https://luma.com/ityzvj7y) | General Tech | HUDA Techno Enclave | **Free** | Luma | [Register](https://luma.com/ityzvj7y) |
 | 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
 | 09 Jan 2027, 10:00 AM - 4:00 PM IST | [AWS SBG MJCET Core Team Get-Together (Team Only )](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318026935) | Cloud Computing | Muffakam Jah College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318026935) |
-| 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.24 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
+| 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.01 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
 | 09 Jan 2027, 10:30 AM - 11:30 AM IST | [Nutanix User Group India \| Community Meetup #2](https://meetup.com/nutanix-user-group-india/events/317819102) | AI/ML | siliconops.ai | **Free** | Meetup | [Register](https://meetup.com/nutanix-user-group-india/events/317819102) |
 | 09 Jan 2027, 12:00 PM - 1:30 PM IST | [Primewise Founders Club National Networking Event- Hyderabad (Online)](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) | Startup/Networking | Online | **Free** | Meetup | [Register](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) |
 | 09 Jan 2027, 2:00 PM - 6:00 PM IST | [Codex Community Workshop - Hyderabad: Problem First, Code Last](https://luma.com/ayw5vc96) | Technical Workshop | Madhura Nagar Colony | **Free** | Luma | [Register](https://luma.com/ayw5vc96) |
@@ -91,6 +92,8 @@ Tracking **37** upcoming events, including **4** hackathons. Times are shown in 
 | 21 Jan 2027, 10:30 PM - 11:30 PM IST | [Post Quantum Cryptography Learning Group: Kickoff](https://meetup.com/lfdt-hyderabad/events/317840870) | Cybersecurity | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317840870) |
 | 22 Jan 2027 - 23 Jan 2027, time TBA | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Hackathon | Hyderabad Institute of Technology and Management | **Free** | Unstop | [Register](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) |
 | 26 Jan 2027, 9:30 PM - 10:30 PM IST | [Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano](https://meetup.com/lfdt-hyderabad/events/317415647) | Blockchain/Web3 | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317415647) |
+| 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [EcoBiz - A Sustainable Idea](https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970) | Startup/Networking | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970) |
+| 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [Meme Mania](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) | AI/ML | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) |
 | 20 Mar 2027, 10:30 AM - 12:30 PM IST | [Ploughback Arc - After Hours](https://luma.com/t47neg0f) | Startup/Networking | WeWork Phoenix H10 - Coworking &amp; Office Space in HITEC City, Hyderabad | **Free** | Luma | [Register](https://luma.com/t47neg0f) |
 | 02 Apr 2027, 10:00 AM - 6:00 PM IST | [Leaf Tech Expo](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) | General Tech | HITEX EXHIBITION CENTER | **Free** | Eventbrite | [Register](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) |
 | 12 May 2027, 6:00 PM - 8:00 PM IST | [Women in Tech Hyderabad - OutGeekWomen](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) | General Tech | Hyderabad | Paid | Eventbrite | [Register](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) |
@@ -99,7 +102,7 @@ Tracking **37** upcoming events, including **4** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (11), **Eventbrite** (4), **Unstop** (4).
+Events are aggregated from **Meetup** (19), **Luma** (11), **Unstop** (6), **Eventbrite** (4).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -229,4 +232,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-31 16:04:05 UTC
+Last updated: 2026-12-31 19:06:21 UTC
