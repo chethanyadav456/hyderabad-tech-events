@@ -29,57 +29,6 @@ URL:https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-v
  entures-1853486
 END:VEVENT
 BEGIN:VEVENT
-UID:evt_bd16259b7f46b1afc110@hyderabad-tech-events
-DTSTAMP:20261229T232156Z
-DTSTART:20261230T033000Z
-DTEND:20261230T100000Z
-SUMMARY:AWS Cloud Arcade
-DESCRIPTION:Press start! Join **AWS Student Builder Group at Koneru Lakshma
- iah Hyderabad - Bowrampet Campus** for a full-day\, hands-on building game
- .This is not a lecture. You get a 4×4 bingo card with 16 real builder tas
- ks. Complete a task\, show proof\, tick the square\, level up.**What you'l
- l do:**✅ Verify your AWS Student Builder status✅ Login to AWS Builder 
- Center + complete your profile✅ Install and sign in to AWS Kiro✅ Join 
- the AI Bootcamp✅ Complete SimuLearn modules✅ Build a working app with 
- Kiro✅ Add features and ship a live public URL✅ Draw a cloud architectu
- re✅ Earn a badge✅ Showcase your work on LinkedIn + Builder Center**Fir
- st 1 hour (8-9 AM):** Student Builder verification\, Builder Center login\
- , and Kiro installation - everyone gets set up together.**Then:** the bing
- o game begins\, square by square.**Who should come?**Beginners to advanced
-  builders. No AWS Console needed. Bring friends\, form a team\, help each 
- other.**Bring:** Laptop\, charger\, college ID card. Builder ID required -
-  create https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampe
- t-campus/events/318003906
-LOCATION:KLH University Kanchan Block\, Gandimaisamma to\, Miyapur Rd\, bes
- ide DRK COLLEGE OF ENGINEERING AND TECHNOLOGY\, Bowrampet\, Hyderabad\, Te
- langana 500043\, India
-URL:https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-cam
- pus/events/318003906
-END:VEVENT
-BEGIN:VEVENT
-UID:evt_8a07a857b1dd7559bd8a@hyderabad-tech-events
-DTSTAMP:20261228T220403Z
-DTSTART:20261230T053000Z
-DTEND:20261230T073000Z
-SUMMARY:Introduction To AWS
-DESCRIPTION:This is the inaugural event of the AWS Student Builder Group at
-  Geethanjali College of Engineering and Technology\, and it is open to stu
- dents of all branches and experience levels. It is an interactive introduc
- tory session that gives attendees a first look at Amazon Web Services and 
- cloud computing. It will cover what cloud computing is and why it matters\
- , the core AWS services and how they are used in the real world\, and the 
- career opportunities in cloud. Attendees will also learn about the AWS Bui
- lder Center\, the free AWS courses and hands-on labs (400+)\, and the free
-  AWS Certification exam vouchers available to members. The session ends wi
- th details on how to join the club and take part in upcoming workshops. ht
- tps://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technol
- ogy/events/317874182/
-LOCATION:Geethanjali College of Engineering and Technology\, Keesara Mandal
- \, Cheeryal Village\, Hyderabad\, Telangana 501303\, India
-URL:https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-te
- chnology/events/317874182/
-END:VEVENT
-BEGIN:VEVENT
 UID:evt_34a392f6096075ba46e8@hyderabad-tech-events
 DTSTAMP:20261228T220352Z
 DTSTART:20261231T033000Z
@@ -153,6 +102,32 @@ LOCATION:Knowledge City\, Knowledge City\, Ilabs Hyderabad Technology Centr
  e\, Silpa Gram Craft Village\, Madhapur\, Hyderabad\, Telangana 500032\, I
  ndia
 URL:https://luma.com/cd2em6ze
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_584c71916a4f17f10989@hyderabad-tech-events
+DTSTAMP:20261231T131900Z
+DTSTART:20270103T113000Z
+DTEND:20270103T130000Z
+SUMMARY:The Sunday Table - AI\, Finance & Tech | 01
+DESCRIPTION:What happens when eight curious people from completely differen
+ t professional circles spend a Sunday evening together? I’ve always foun
+ d that some of the most interesting conversations happen with people worki
+ ng on problems very different from my own. The Sunday Table is a small exp
+ eriment around that idea. For the first edition\, I’m bringing together 
+ eight people from across artificial intelligence\, quantitative finance\, 
+ technology\, research and entrepreneurship\, most of whom have never met e
+ ach other. People building interesting things\, exploring unconventional i
+ deas\, solving difficult problems or simply deeply curious about the world
+  around them. How does it work? Everyone gets five minutes to share: What 
+ they’re currently working on. Something interesting they’ve discovered
+  or learnt recently. One question they’d love to have the room’s persp
+ ective on. The question could be about something you’re building\, a dec
+ ision you’re struggling with\, an assumption you’d like challenged or 
+ ev https://luma.com/a0k3qeax
+LOCATION:district150 by QUORUM\, district150 by QUORUM\, Gate 6\, Elixir To
+ wer\, Level 4\, Knowledge City Rd\, Silpa Gram Craft Village\, Madhapur\, 
+ Hyderabad\, Telangana 500032\, India
+URL:https://luma.com/a0k3qeax
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_689d14a126ba77e18406@hyderabad-tech-events
@@ -446,7 +421,7 @@ URL:https://meetup.com/devday_hyderabad/events/316015035/
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_f64f58a26f11e0234149@hyderabad-tech-events
-DTSTAMP:20261231T041501Z
+DTSTAMP:20261231T131940Z
 DTSTART:20270109T043000Z
 DTEND:20270109T103000Z
 SUMMARY:AWS SBG MJCET Core Team Get-Together (Team Only )
@@ -795,6 +770,21 @@ DESCRIPTION:When people talk about decentralisation in blockchains\, they u
  tup.com/lfdt-hyderabad/events/317415647
 LOCATION:Online event
 URL:https://meetup.com/lfdt-hyderabad/events/317415647
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_dbf72ca36b60b0bfa6cc@hyderabad-tech-events
+DTSTAMP:20261231T131900Z
+DTSTART:20270320T050000Z
+DTEND:20270320T070000Z
+SUMMARY:Ploughback Arc - After Hours
+DESCRIPTION:Join us for a candid conversation on the economics of scaling\,
+  founder dependency and the financial foundations of building an enduring 
+ business. https://luma.com/t47neg0f
+LOCATION:WeWork Phoenix H10 - Coworking & Office Space in HITEC City\, Hyde
+ rabad\, WeWork Phoenix H10 - Coworking & Office Space in HITEC City\, Hyde
+ rabad\, 6th floor\, Tower 2\, Phoenix H10\, Phoenix Sez Access Rd\, Phase 
+ 2\, HITEC City\, Telangana 500081\, India
+URL:https://luma.com/t47neg0f
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_181a4ae90d604c4f2b66@hyderabad-tech-events
