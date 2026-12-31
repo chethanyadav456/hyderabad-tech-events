@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-31T13:18:38Z`
+Last successful synchronization: `2026-12-31T16:04:05Z`
 
 Tracking **37** upcoming events, including **4** hackathons. Times are shown in IST.
 
@@ -44,6 +44,7 @@ Tracking **37** upcoming events, including **4** hackathons. Times are shown in 
 | 06 Jan 2027, 11:30 PM IST - 07 Jan 2027, 12:30 AM IST | [Become an AI Builder in 2027: Inside the ODSC AI Accelerator](https://meetup.com/odsc-hyderabad-data-science/events/317671311) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/odsc-hyderabad-data-science/events/317671311) |
 | 07 Jan 2027, 10:00 AM - 4:00 PM IST | [AWS SBG MJCET Core Team Get-Together (Team Only)](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) | Cloud Computing | Muffakam Jah College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) |
 | 07 Jan 2027, 6:00 PM - 6:30 PM IST | [Super Intelligence Creators Circle Hyderabad (Online)](https://luma.com/daaj9ui6) | AI/ML | Online | **Free** | Luma | [Register](https://luma.com/daaj9ui6) |
+| 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
 
 ### Upcoming Hackathons
 
@@ -228,4 +229,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-31 13:18:38 UTC
+Last updated: 2026-12-31 16:04:05 UTC
