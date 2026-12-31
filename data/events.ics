@@ -445,6 +445,21 @@ LOCATION:Sahaj Software\, 13th floor\, Unit 1306\, Sky city building\, Rahm
 URL:https://meetup.com/devday_hyderabad/events/316015035/
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_f64f58a26f11e0234149@hyderabad-tech-events
+DTSTAMP:20261231T041501Z
+DTSTART:20270109T043000Z
+DTEND:20270109T103000Z
+SUMMARY:AWS SBG MJCET Core Team Get-Together (Team Only )
+DESCRIPTION:This get-together is exclusively for the core team members of t
+ he AWS Student Builder Group at MJCET. We'll catch up\, talk about AWS\, e
+ xplore how AWS Builder Center can help us learn and build\, and plan how t
+ o promote it across our college. https://meetup.com/aws-sbg-muffakham-jah-
+ college-of-engineering-and-tech/events/318026935
+LOCATION:Muffakam Jah College of Engineering and Technology\, Banjara Hills
+URL:https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tec
+ h/events/318026935
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_7ef523807a924a4c238f@hyderabad-tech-events
 DTSTAMP:20261229T232132Z
 DTSTART:20270109T050000Z
