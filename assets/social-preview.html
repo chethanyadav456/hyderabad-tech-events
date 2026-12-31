@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: linear-gradient(155deg, #0a1b31 0%, #0c2443 50%, #0f2f52 100%);
+    position: relative;
+  }
+  .stars {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(1.5px 1.5px at 620px 80px, rgba(255,255,255,0.7), transparent 60%),
+      radial-gradient(1px 1px at 760px 150px, rgba(255,255,255,0.5), transparent 60%),
+      radial-gradient(1.5px 1.5px at 920px 60px, rgba(255,255,255,0.6), transparent 60%),
+      radial-gradient(1px 1px at 1060px 130px, rgba(255,255,255,0.45), transparent 60%),
+      radial-gradient(2px 2px at 1180px 90px, rgba(255,255,255,0.6), transparent 60%),
+      radial-gradient(1px 1px at 840px 210px, rgba(255,255,255,0.4), transparent 60%),
+      radial-gradient(1.5px 1.5px at 990px 180px, rgba(255,255,255,0.35), transparent 60%),
+      radial-gradient(1px 1px at 700px 260px, rgba(255,255,255,0.3), transparent 60%),
+      radial-gradient(1px 1px at 1130px 250px, rgba(255,255,255,0.35), transparent 60%);
+  }
+  .glow {
+    position: absolute;
+    width: 800px; height: 480px;
+    top: -190px; right: -120px;
+    background: radial-gradient(closest-side, rgba(56,160,255,0.20), transparent 70%);
+  }
+  .content {
+    position: absolute;
+    top: 62px; left: 64px;
+    width: 560px;
+    z-index: 3;
+  }
+  .eyebrow {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 14.5px; font-weight: 600;
+    letter-spacing: 3px;
+    color: #5fd4c4;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .eyebrow .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #42d696;
+    box-shadow: 0 0 10px 2px rgba(66,214,150,0.55);
+    flex: none;
+  }
+  h1 {
+    font-family: 'Sora', sans-serif;
+    font-weight: 800;
+    font-size: 71px;
+    line-height: 1.04;
+    color: #ffffff;
+    letter-spacing: -1.5px;
+    margin-bottom: 24px;
+  }
+  h1 .accent {
+    background: linear-gradient(92deg, #4fc3f7 0%, #5fd4c4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tagline {
+    font-size: 22px;
+    line-height: 1.45;
+    color: #c3d6ea;
+    font-weight: 400;
+    margin-bottom: 30px;
+  }
+  .tagline strong { color: #ffffff; font-weight: 600; }
+  .pills {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    margin-bottom: 34px;
+    max-width: 540px;
+  }
+  .pill {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 100px;
+    letter-spacing: 0.2px;
+  }
+  .pill.blue   { background: rgba(79,195,247,0.15); color: #7ed3fa; border: 1px solid rgba(79,195,247,0.45); }
+  .pill.green  { background: rgba(66,214,150,0.13); color: #6fe5b4; border: 1px solid rgba(66,214,150,0.42); }
+  .pill.orange { background: rgba(255,171,92,0.13); color: #ffbe85; border: 1px solid rgba(255,171,92,0.45); }
+  .pill.violet { background: rgba(167,139,250,0.14); color: #c0a8fc; border: 1px solid rgba(167,139,250,0.45); }
+  .footer {
+    position: absolute;
+    left: 64px; bottom: 54px;
+    width: 375px;
+    z-index: 4;
+  }
+  .sources {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #7d95b0;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+  }
+  .sources span { color: #a9c1d9; }
+  .tg {
+    display: flex; align-items: center; gap: 9px;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #8ec9f5;
+  }
+  .tg svg { flex: none; }
+  .skyline {
+    position: absolute;
+    bottom: -8px;
+    right: -28px;
+    width: 792px;
+    z-index: 2;
+    filter: drop-shadow(0 -4px 36px rgba(56,150,255,0.22));
+  }
+</style>
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="glow"></div>
+
+  <div class="content">
+    <div class="eyebrow"><span class="dot"></span>Community-driven &middot; updated every 3 hours</div>
+    <h1>Hyderabad<br><span class="accent">Tech Events</span></h1>
+    <div class="tagline">Tech meetups, hackathons &amp; startup events in Hyderabad, India. One list, always current.</div>
+    <div class="pills">
+      <span class="pill blue">Meetups</span>
+      <span class="pill green">Hackathons</span>
+      <span class="pill orange">Startup Networking</span>
+      <span class="pill violet">Workshops</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="sources">Aggregated from <span>Meetup &middot; Luma &middot; Unstop &middot; Eventbrite &middot; T-Hub</span> and more</div>
+    <div class="tg">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="#8ec9f5"><path d="M9.04 15.31l-.38 5.32c.54 0 .78-.23 1.06-.51l2.55-2.44 5.28 3.87c.97.53 1.66.25 1.92-.89L21.96 3.9c.31-1.42-.51-1.98-1.46-1.63L2.6 9.4c-1.4.54-1.38 1.32-.24 1.67l4.57 1.43L17.5 5.5c.5-.33.95-.15.58.18"/></svg>
+      @eventshyderabad
+    </div>
+  </div>
+
+  <img class="skyline" src="hyderabad-skyline.png" alt="">
+</body>
+</html>

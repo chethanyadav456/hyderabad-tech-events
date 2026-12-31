@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hyderabad-logo.png" alt="Hyderabad Logo" width="300">
+<img src="assets/social-preview.png" alt="Hyderabad Tech Events: tech meetups, hackathons and startup events in Hyderabad, India">
 
 # Hyderabad Tech Meetups & Startup Events
 
