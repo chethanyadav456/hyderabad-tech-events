@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2026-12-31T19:06:21Z`
+Last successful synchronization: `2027-01-01T01:30:34Z`
 
 Tracking **39** upcoming events, including **4** hackathons. Times are shown in IST.
 
@@ -46,6 +46,7 @@ Tracking **39** upcoming events, including **4** hackathons. Times are shown in 
 | 07 Jan 2027, 10:00 AM - 4:00 PM IST | [AWS SBG MJCET Core Team Get-Together (Team Only)](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) | Cloud Computing | Muffakam Jah College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318018618) |
 | 07 Jan 2027, 6:00 PM - 6:30 PM IST | [Super Intelligence Creators Circle Hyderabad (Online)](https://luma.com/daaj9ui6) | AI/ML | Online | **Free** | Luma | [Register](https://luma.com/daaj9ui6) |
 | 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
+| 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
 
 ### Upcoming Hackathons
 
@@ -232,4 +233,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2026-12-31 19:06:21 UTC
+Last updated: 2027-01-01 01:30:34 UTC
