@@ -19,15 +19,17 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2027-01-01T13:18:30Z`
+Last successful synchronization: `2027-01-01T19:10:02Z`
 
-Tracking **41** upcoming events, including **4** hackathons. Times are shown in IST.
+Tracking **42** upcoming events, including **4** hackathons. Times are shown in IST.
 
 ### Today's Events
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
+| 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 02 Jan 2027, 5:00 PM - 7:00 PM IST | [YUTLI FOUNDERS CONNECT](https://luma.com/i8tgonf9) | Startup/Networking | GoPunch - The Marcom Company | **Free** | Luma | [Register](https://luma.com/i8tgonf9) |
 
 ### This Week
 
@@ -35,6 +37,7 @@ Tracking **41** upcoming events, including **4** hackathons. Times are shown in 
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 02 Jan 2027, 5:00 PM - 7:00 PM IST | [YUTLI FOUNDERS CONNECT](https://luma.com/i8tgonf9) | Startup/Networking | GoPunch - The Marcom Company | **Free** | Luma | [Register](https://luma.com/i8tgonf9) |
 | 03 Jan 2027, 5:00 PM - 6:30 PM IST | [The Sunday Table - AI, Finance &amp; Tech \| 01](https://luma.com/a0k3qeax) | AI/ML | district150 by QUORUM | **Free** | Luma | [Register](https://luma.com/a0k3qeax) |
 | 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
@@ -61,6 +64,7 @@ Tracking **41** upcoming events, including **4** hackathons. Times are shown in 
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
+| 02 Jan 2027, 5:00 PM - 7:00 PM IST | [YUTLI FOUNDERS CONNECT](https://luma.com/i8tgonf9) | Startup/Networking | GoPunch - The Marcom Company | **Free** | Luma | [Register](https://luma.com/i8tgonf9) |
 | 03 Jan 2027, 5:00 PM - 6:30 PM IST | [The Sunday Table - AI, Finance &amp; Tech \| 01](https://luma.com/a0k3qeax) | AI/ML | district150 by QUORUM | **Free** | Luma | [Register](https://luma.com/a0k3qeax) |
 | 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
 | 05 Jan 2027, 10:00 AM - 3:00 PM IST | [Pitch to ivi](https://luma.com/idxynxv7) | Startup/Networking | I-Venture @ ISB | **Free** | Luma | [Register](https://luma.com/idxynxv7) |
@@ -103,7 +107,7 @@ Tracking **41** upcoming events, including **4** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (11), **Unstop** (8), **Eventbrite** (4).
+Events are aggregated from **Meetup** (19), **Luma** (12), **Unstop** (8), **Eventbrite** (4).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -233,4 +237,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2027-01-01 13:18:30 UTC
+Last updated: 2027-01-01 19:10:02 UTC
