@@ -19,23 +19,21 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2027-01-01T01:30:34Z`
+Last successful synchronization: `2027-01-01T13:18:30Z`
 
-Tracking **39** upcoming events, including **4** hackathons. Times are shown in IST.
+Tracking **41** upcoming events, including **4** hackathons. Times are shown in IST.
 
 ### Today's Events
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
-| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 
 ### This Week
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
-| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
 | 03 Jan 2027, 5:00 PM - 6:30 PM IST | [The Sunday Table - AI, Finance &amp; Tech \| 01](https://luma.com/a0k3qeax) | AI/ML | district150 by QUORUM | **Free** | Luma | [Register](https://luma.com/a0k3qeax) |
 | 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
@@ -62,7 +60,6 @@ Tracking **39** upcoming events, including **4** hackathons. Times are shown in 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
-| 01 Jan 2027, 4:00 PM - 6:00 PM IST | [🚀 AWS Connect - Hyderabad](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) | Cloud Computing | AMR Planet Mall | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-sreenidhi-institute-of-science-and-technology/events/317898066) |
 | 02 Jan 2027, 4:00 PM - 5:00 PM IST | [On AI safety](https://luma.com/cd2em6ze) | AI/ML | Knowledge City | **Free** | Luma | [Register](https://luma.com/cd2em6ze) |
 | 03 Jan 2027, 5:00 PM - 6:30 PM IST | [The Sunday Table - AI, Finance &amp; Tech \| 01](https://luma.com/a0k3qeax) | AI/ML | district150 by QUORUM | **Free** | Luma | [Register](https://luma.com/a0k3qeax) |
 | 05 Jan 2027, 10:00 AM - 1:00 PM IST | [AWS Student Builder Group Induction 2027 \| Getting Started with AWS Amplify](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) | Cloud Computing | Vidya Jyothi Institute of Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-vidya-jyothi-institute-of-technology/events/318014123) |
@@ -95,6 +92,9 @@ Tracking **39** upcoming events, including **4** hackathons. Times are shown in 
 | 26 Jan 2027, 9:30 PM - 10:30 PM IST | [Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano](https://meetup.com/lfdt-hyderabad/events/317415647) | Blockchain/Web3 | Online | **Free** | Meetup | [Register](https://meetup.com/lfdt-hyderabad/events/317415647) |
 | 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [EcoBiz - A Sustainable Idea](https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970) | Startup/Networking | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/ecobiz-a-sustainable-idea-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderaba-1860970) |
 | 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [Meme Mania](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) | AI/ML | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) |
+| 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [The Big Brand Theory](https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185) | General Tech | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185) |
+| 08 Feb 2027, 12:00 AM IST - 11 Feb 2027, 11:59 PM IST | [Bulls and Bears](https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175) | Technical Workshop | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175) |
+| 25 Feb 2027, 10:30 PM IST - 26 Feb 2027, 12:30 AM IST | [Feb 25 - MCP, Agents and Skills Meetup](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317571126) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317571126) |
 | 20 Mar 2027, 10:30 AM - 12:30 PM IST | [Ploughback Arc - After Hours](https://luma.com/t47neg0f) | Startup/Networking | WeWork Phoenix H10 - Coworking &amp; Office Space in HITEC City, Hyderabad | **Free** | Luma | [Register](https://luma.com/t47neg0f) |
 | 02 Apr 2027, 10:00 AM - 6:00 PM IST | [Leaf Tech Expo](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) | General Tech | HITEX EXHIBITION CENTER | **Free** | Eventbrite | [Register](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) |
 | 12 May 2027, 6:00 PM - 8:00 PM IST | [Women in Tech Hyderabad - OutGeekWomen](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) | General Tech | Hyderabad | Paid | Eventbrite | [Register](https://eventbrite.com/e/women-in-tech-hyderabad-outgeekwomen-tickets-1330296746379) |
@@ -103,7 +103,7 @@ Tracking **39** upcoming events, including **4** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (11), **Unstop** (6), **Eventbrite** (4).
+Events are aggregated from **Meetup** (19), **Luma** (11), **Unstop** (8), **Eventbrite** (4).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -111,6 +111,7 @@ Machine-readable data: [events.json](data/events.json), [events.csv](data/events
 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
+| 31 Dec 2026, 9:00 AM - 11:00 AM IST | [Inauguration Day](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) | Cloud Computing | KLH University, Bowrampet | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388) |
 | 30 Dec 2026, 11:00 AM - 1:00 PM IST | [Introduction To AWS](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) | Cloud Computing | Geethanjali College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-geethanjali-college-of-engineering-and-technology/events/317874182) |
 | 30 Dec 2026, 9:00 AM - 3:30 PM IST | [AWS Cloud Arcade](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) | Cloud Computing | KLH University Kanchan Block | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-campus/events/318003906) |
 | 25 Jul 2026, 4:00 PM - 6:00 PM IST | [AI-First Engineering: How Agents Are Changing Software Development](https://meetup.com/agentic-engineering-and-modern-deployments/events/315549201) | AI/ML | Online | Unknown | Meetup | [Register](https://meetup.com/agentic-engineering-and-modern-deployments/events/315549201) |
@@ -120,9 +121,8 @@ Machine-readable data: [events.json](data/events.json), [events.csv](data/events
 | 30 May 2026, 9:30 AM - 4:00 PM IST | [GrafanaCON Local meetup Hyderabad](https://meetup.com/grafana-friends-hyderabad/events/314211501) | General Tech | Tech Mahindra Learning World | Unknown | Meetup | [Register](https://meetup.com/grafana-friends-hyderabad/events/314211501) |
 | 27 May 2026, 9:00 AM - 5:00 PM IST | [SREday Hyderabad 2026 Q2](https://luma.com/sreday-2026-hyderabad-q2) | General Tech | Knowledge City Road | Unknown | Luma | [Register](https://luma.com/sreday-2026-hyderabad-q2) |
 | 23 May 2026, 10:00 AM - 1:00 PM IST | [Scaling AI in Organisations](https://luma.com/snts5g1i) | AI/ML | DevX | Unknown | Luma | [Register](https://luma.com/snts5g1i) |
-| 16 May 2026, 10:00 AM - 12:30 PM IST | [GenAI in Production (RAG + Agents)](https://luma.com/hslrfd8m) | AI/ML | To Be Announced | Unknown | Luma | [Register](https://luma.com/hslrfd8m) |
 
-*Showing 10 most recent completed events. Total archived events: 39*
+*Showing 10 most recent completed events. Total archived events: 40*
 
 <!-- GENERATED:EVENTS:END -->
 
@@ -233,4 +233,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2027-01-01 01:30:34 UTC
+Last updated: 2027-01-01 13:18:30 UTC

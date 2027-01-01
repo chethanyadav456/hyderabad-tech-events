@@ -29,29 +29,6 @@ URL:https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-v
  entures-1853486
 END:VEVENT
 BEGIN:VEVENT
-UID:evt_34a392f6096075ba46e8@hyderabad-tech-events
-DTSTAMP:20261228T220352Z
-DTSTART:20261231T033000Z
-DTEND:20261231T053000Z
-SUMMARY:Inauguration Day
-DESCRIPTION:\\*AWS Student Builder Group - KLH Inauguration Day\\*Join us f
- or the official inauguration of the AWS Student Builder Group at KL Univer
- sity\, Hyderabad - Bowrampet Campus!This is where our journey begins. Meet
-  the core team\, learn what the Student Builder Group is all about\, and d
- iscover how you can learn\, build\, and grow with AWS - through hands-on s
- essions\, community events\, hackathons\, and real projects.Whether you ar
- e a beginner curious about cloud or already building\, this community is f
- or you.Started small. Ending big. ☁️🚀\\*What to expect:\\*\\- Offic
- ial inauguration of AWS SBG KLH\\- Meet the core team\\- What we will do t
- his year\\- How to join and get started with AWS Builder Center\\- Network
- ing with fellow buildersCome\, be part . https://meetup.com/aws-sbg-at-kon
- eru-lakshmaiah-hyderabad-bowrampet-campus/events/317906388/
-LOCATION:KLH University\, Bowrampet\, ALEAP Industrial Area\, Bowrampet\, H
- yderabad\, Telangana 500043\, India
-URL:https://meetup.com/aws-sbg-at-koneru-lakshmaiah-hyderabad-bowrampet-cam
- pus/events/317906388/
-END:VEVENT
-BEGIN:VEVENT
 UID:evt_58131b82a1086e2c5f10@hyderabad-tech-events
 DTSTAMP:20261229T232156Z
 DTSTART:20270101T103000Z
@@ -827,6 +804,86 @@ LOCATION:National Institute of Agricultural Extension Management (MANAGE)\,
  GE)\, Hyderabad
 URL:https://unstop.com/competitions/meme-mania-unnayan27-national-institute
  -of-agricultural-extension-management-manage-hyderabad-1861071
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_b6c7549c058f67017b46@hyderabad-tech-events
+DTSTAMP:20270101T131913Z
+DTSTART:20270131T183000Z
+DTEND:20270215T182900Z
+SUMMARY:The Big Brand Theory
+DESCRIPTION:The Big Brand Theory invites creative minds to reimagine the fu
+ ture of some of the world's most iconic brands. Under the theme "Brand Gen
+ esis 2.0: Beyond Today\, Into Possibility"\, participants will conceptuali
+ ze innovative product categories that are currently absent from the market
+ . This is your chance to craft the next big idea\, aligning your vision wi
+ th the ethos of the chosen brand or market already present ones in a very 
+ unique and creative manner. This competition challenges you to think outsi
+ de the box\, create compelling marketing strategies\, and showcase your br
+ anding expertise. If you have the passion to transform ideas into impactfu
+ l innovations\, this stage is yours! Brand Selection: Participants must ch
+ oose one of the following brands: ITC Britannia Godrej Dabur Amul HUL Nest
+ le PepsiCo P&G Deliverables: Teams must create and submit a presentation t
+ hat includes: Product Concept: An original and innovative product category
+  not currently available in the market. Product (Brand) https://unstop.com
+ /competitions/the-big-brand-theory-unnayan27-national-institute-of-agricul
+ tural-extension-management-manage-hyderabad-1861185
+LOCATION:National Institute of Agricultural Extension Management (MANAGE)\,
+  Hyderabad\, National Institute of Agricultural Extension Management (MANA
+ GE)\, Hyderabad
+URL:https://unstop.com/competitions/the-big-brand-theory-unnayan27-national
+ -institute-of-agricultural-extension-management-manage-hyderabad-1861185
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_0555dc6f779e551b4432@hyderabad-tech-events
+DTSTAMP:20270101T131914Z
+DTSTART:20270207T183000Z
+DTEND:20270211T182900Z
+SUMMARY:Bulls and Bears
+DESCRIPTION:Bulls and Bears is a hands-on stock market simulation where par
+ ticipants experience the dynamics of real-time trading without any financi
+ al risk. Over three consecutive days\, participants will trade using virtu
+ al currency during actual market hours\, making decisions based on live ma
+ rket movements. The challenge tests market awareness\, strategy\, timing\,
+  and discipline rather than luck. Participants must adapt to changing mark
+ et conditions and manage their portfolios effectively to maximize returns.
+  Winners will be declared based on the highest cumulative virtual profit a
+ t the end of Day 3. Eligibility: Open to undergraduate CAT aspirants and p
+ ostgraduate students across India Individual participation only Unlimited 
+ entries allowed from each institution The organizing team holds the author
+ ity to modify rules and make final decisions concerning eligibility and ju
+ dging https://unstop.com/competitions/bulls-and-bears-unnayan27-national-i
+ nstitute-of-agricultural-extension-management-manage-hyderabad-1861175
+LOCATION:National Institute of Agricultural Extension Management (MANAGE)\,
+  Hyderabad\, National Institute of Agricultural Extension Management (MANA
+ GE)\, Hyderabad
+URL:https://unstop.com/competitions/bulls-and-bears-unnayan27-national-inst
+ itute-of-agricultural-extension-management-manage-hyderabad-1861175
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_c87c58d748851798777c@hyderabad-tech-events
+DTSTAMP:20270101T131930Z
+DTSTART:20270225T170000Z
+DTEND:20270225T190000Z
+SUMMARY:Feb 25 - MCP\, Agents and Skills Meetup
+DESCRIPTION:Join our virtual meetup to hear talks from experts on cutting-e
+ dge topics across MCP\, agents and skills.**Date\, Time and Location**Feb 
+ 25\, 20279:00 AM - 11:00 AM PSTOnline. **[Register for the Zoom!](https://
+ voxel51.com/events/mcp-agents-skills-meetup-february-25-2027)****Your Agen
+ t Crashed After a Tool Call. Now What?**Agent demos rarely show what happe
+ ns when the worker dies halfway through a tool workflow. I’ll demonstrat
+ e crash recovery with LangGraph and Pydantic AI using Azure Durable Task S
+ cheduler. I’ll show persisted progress\, retries\, and a human approval 
+ step. I’ll distinguish workflow recovery from external effects: preventi
+ ng duplicate effects requires idempotency enforced by the external API.*Ab
+ out the Speaker*[Tamir Dresher](https://www.linkedin.com/in/tamirdresher/)
+  is a Principal Engineer on Microsoft's Azure Serverless team. Tamir built
+  the official Azure Durable Task Scheduler integrations for LangGraph and 
+ Pydantic AI.**Before You Connect That MCP Server: What It Ca https://meetu
+ p.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/3175
+ 71126
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-me
+ etup/events/317571126
 END:VEVENT
 BEGIN:VEVENT
 UID:evt_dbf72ca36b60b0bfa6cc@hyderabad-tech-events
