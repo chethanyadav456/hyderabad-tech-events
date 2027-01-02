@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2027-01-02T15:50:56Z`
+Last successful synchronization: `2027-01-02T19:04:35Z`
 
 Tracking **45** upcoming events, including **4** hackathons. Times are shown in IST.
 
@@ -28,6 +28,8 @@ Tracking **45** upcoming events, including **4** hackathons. Times are shown in 
 | Date | Event | Category | Venue | Price | Source | Register |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov 2026, 12:00 AM IST - 17 Feb 2027, 11:59 PM IST | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Hackathon | Next Bharat Ventures | **Free** | Unstop | [Register](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) |
+| 03 Jan 2027, 11:30 AM - 1:30 PM IST | [AI &amp; Future of Digital Marketing - Telugu Meetup](https://meetup.com/telugu-digital-marketers-community/events/318054635) | AI/ML | Nexus Mall Food court | **Free** | Meetup | [Register](https://meetup.com/telugu-digital-marketers-community/events/318054635) |
+| 03 Jan 2027, 5:00 PM - 6:30 PM IST | [The Sunday Table - AI, Finance &amp; Tech \| 01](https://luma.com/a0k3qeax) | AI/ML | district150 by QUORUM | **Free** | Luma | [Register](https://luma.com/a0k3qeax) |
 
 ### This Week
 
@@ -248,4 +250,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2027-01-02 15:50:56 UTC
+Last updated: 2027-01-02 19:04:35 UTC
