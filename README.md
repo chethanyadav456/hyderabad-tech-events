@@ -19,7 +19,7 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2027-01-01T19:10:02Z`
+Last successful synchronization: `2027-01-02T04:05:27Z`
 
 Tracking **42** upcoming events, including **4** hackathons. Times are shown in IST.
 
@@ -48,6 +48,10 @@ Tracking **42** upcoming events, including **4** hackathons. Times are shown in 
 | 07 Jan 2027, 6:00 PM - 6:30 PM IST | [Super Intelligence Creators Circle Hyderabad (Online)](https://luma.com/daaj9ui6) | AI/ML | Online | **Free** | Luma | [Register](https://luma.com/daaj9ui6) |
 | 07 Jan 2027, 9:30 PM - 10:30 PM IST | [Kong Konnect 2027: Platform Roadmap &amp; Vision](https://meetup.com/kong-hyderabad/events/317749512) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/kong-hyderabad/events/317749512) |
 | 08 Jan 2027, 6:30 AM - 8:30 AM IST | [Find a Cofounder, Help or Join a Tech Startup](https://meetup.com/hyderabad-startup-founder-101/events/317827919) | Hackathon | Online | **Free** | Meetup +1 | [Register](https://meetup.com/hyderabad-startup-founder-101/events/317827919) |
+| 09 Jan 2027, 8:00 AM IST | [SOZO](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) | Hackathon | IIT Hyderabad | **Free** | Unstop | [Register](https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353) |
+| 09 Jan 2027, 9:00 AM - 5:00 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
+| 09 Jan 2027, 9:00 AM - 1:00 PM IST | [New TechIndia](https://luma.com/ityzvj7y) | General Tech | HUDA Techno Enclave | **Free** | Luma | [Register](https://luma.com/ityzvj7y) |
+| 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
 
 ### Upcoming Hackathons
 
@@ -237,4 +241,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2027-01-01 19:10:02 UTC
+Last updated: 2027-01-02 04:05:27 UTC

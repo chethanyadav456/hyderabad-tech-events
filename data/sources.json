@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-01T19:16:33Z",
+  "generated_at": "2027-01-02T04:10:10Z",
   "metrics": {
-    "generated_at": "2027-01-01T19:10:02Z",
-    "events_before": 42,
+    "generated_at": "2027-01-02T04:05:27Z",
+    "events_before": 43,
     "events_after": 43,
     "archive_count": 40,
-    "raw_events": 331,
+    "raw_events": 328,
     "accepted_events": 37,
     "deduplicated_events": 33,
     "duplicates_removed": 4,
-    "new_events": 1,
+    "new_events": 0,
     "updated_events": 0,
     "events_archived": 0,
     "stale_filtered_out": 0,
@@ -18,8 +18,7 @@
       "no technology or startup keyword match": 50,
       "excluded keyword: marathon": 1,
       "outside Hyderabad metropolitan area": 51,
-      "online event without Hyderabad community connection": 140,
-      "expired": 62,
+      "online event without Hyderabad community connection": 138,
       "excluded keyword: 2nd to 12th grade": 20,
       "excluded keyword: free medical camp": 12,
       "excluded keyword: literary": 24,
@@ -28,12 +27,13 @@
       "excluded keyword: albert's list": 1,
       "excluded keyword: water industry": 1,
       "excluded keyword: training in hyderabad": 1,
+      "expired": 61,
       "schema invalid: end_at must not be before start_at": 1
     },
     "successful_sources": 16,
     "failed_sources": 0,
-    "failed_requests": 6,
-    "successful_requests": 166,
+    "failed_requests": 5,
+    "successful_requests": 167,
     "validation_errors": [],
     "quarantined_events": 0
   },
@@ -44,7 +44,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 0.001,
+      "duration_seconds": 0.0,
       "details": {}
     },
     {
@@ -53,7 +53,7 @@
       "events_discovered": 25,
       "events_returned": 25,
       "errors": [],
-      "duration_seconds": 23.163,
+      "duration_seconds": 23.898,
       "details": {
         "discovered_calendar_ids": [
           "cal-63UOFcweB97l2gc",
@@ -74,10 +74,10 @@
     {
       "source": "meetup",
       "ok": true,
-      "events_discovered": 108,
-      "events_returned": 108,
+      "events_discovered": 105,
+      "events_returned": 105,
       "errors": [],
-      "duration_seconds": 62.242,
+      "duration_seconds": 59.318,
       "details": {
         "topic_errors": [],
         "group_errors": [],
@@ -127,7 +127,7 @@
         ],
         "detail_fetch_failures": [],
         "detail_fetches": 40,
-        "detail_candidates": 107
+        "detail_candidates": 105
       }
     },
     {
@@ -140,7 +140,7 @@
         "https://www.eventbrite.com/d/india--hyderabad/technology/: HTTP 405",
         "https://www.eventbrite.com/d/india--hyderabad/upcoming/: HTTP 405"
       ],
-      "duration_seconds": 8.78,
+      "duration_seconds": 10.759,
       "details": {
         "listing_errors": [
           "https://www.eventbrite.com/d/india--hyderabad/tech-events/: HTTP 405",
@@ -158,7 +158,7 @@
       "events_discovered": 6,
       "events_returned": 6,
       "errors": [],
-      "duration_seconds": 14.343,
+      "duration_seconds": 13.601,
       "details": {}
     },
     {
@@ -167,7 +167,7 @@
       "events_discovered": 37,
       "events_returned": 37,
       "errors": [],
-      "duration_seconds": 2.623,
+      "duration_seconds": 2.607,
       "details": {}
     },
     {
@@ -176,7 +176,7 @@
       "events_discovered": 49,
       "events_returned": 49,
       "errors": [],
-      "duration_seconds": 1.45,
+      "duration_seconds": 1.589,
       "details": {
         "feed_errors": []
       }
@@ -187,7 +187,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 0.902,
+      "duration_seconds": 2.662,
       "details": {}
     },
     {
@@ -196,7 +196,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 1.655,
+      "duration_seconds": 1.724,
       "details": {}
     },
     {
@@ -205,7 +205,7 @@
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "duration_seconds": 0.173,
+      "duration_seconds": 0.138,
       "details": {}
     },
     {
@@ -214,7 +214,7 @@
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "duration_seconds": 3.271,
+      "duration_seconds": 2.644,
       "details": {}
     },
     {
@@ -223,7 +223,7 @@
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "duration_seconds": 0.859,
+      "duration_seconds": 0.917,
       "details": {}
     },
     {
@@ -232,7 +232,7 @@
       "events_discovered": 12,
       "events_returned": 12,
       "errors": [],
-      "duration_seconds": 20.884,
+      "duration_seconds": 20.797,
       "details": {}
     },
     {
@@ -241,7 +241,7 @@
       "events_discovered": 4,
       "events_returned": 4,
       "errors": [],
-      "duration_seconds": 325.94,
+      "duration_seconds": 221.247,
       "details": {}
     },
     {
@@ -250,7 +250,7 @@
       "events_discovered": 80,
       "events_returned": 80,
       "errors": [],
-      "duration_seconds": 7.071,
+      "duration_seconds": 7.362,
       "details": {}
     },
     {
@@ -265,25 +265,25 @@
   ],
   "persistent_source_state": {
     "manual": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "luma": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 25,
       "events_returned": 25,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -304,13 +304,13 @@
       }
     },
     "meetup": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
-      "events_discovered": 108,
-      "events_returned": 108,
+      "events_discovered": 105,
+      "events_returned": 105,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -362,12 +362,12 @@
         ],
         "detail_fetch_failures": [],
         "detail_fetches": 40,
-        "detail_candidates": 107
+        "detail_candidates": 105
       }
     },
     "eventbrite": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 8,
       "events_returned": 8,
@@ -376,7 +376,7 @@
         "https://www.eventbrite.com/d/india--hyderabad/technology/: HTTP 405",
         "https://www.eventbrite.com/d/india--hyderabad/upcoming/: HTTP 405"
       ],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -391,37 +391,37 @@
       }
     },
     "unstop": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 6,
       "events_returned": 6,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "devfolio": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 37,
       "events_returned": 37,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "hackerearth": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 49,
       "events_returned": 49,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {
@@ -429,109 +429,109 @@
       }
     },
     "gdg_hyderabad": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "aws_user_group": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "thub": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "hysea": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 1,
       "events_returned": 1,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "tie_hyderabad": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "cie_iiit": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 12,
       "events_returned": 12,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "feeds": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 0,
       "events_returned": 0,
       "errors": [],
-      "success_count": 37,
+      "success_count": 38,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "microsoft_reactor": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 80,
       "events_returned": 80,
       "errors": [],
-      "success_count": 32,
+      "success_count": 33,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
     },
     "iiit_hyderabad": {
-      "last_run_at": "2027-01-01T19:10:02Z",
-      "last_success_at": "2027-01-01T19:10:02Z",
+      "last_run_at": "2027-01-02T04:05:27Z",
+      "last_success_at": "2027-01-02T04:05:27Z",
       "last_status": "ok",
       "events_discovered": 4,
       "events_returned": 4,
       "errors": [],
-      "success_count": 19,
+      "success_count": 20,
       "failure_count": 0,
       "success_rate": 1.0,
       "details": {}
