@@ -19,9 +19,9 @@ A curated, community-driven list of tech meetups, startup events, and networking
 
 ## Upcoming Tech Events
 
-Last successful synchronization: `2027-01-02T04:05:27Z`
+Last successful synchronization: `2027-01-02T07:20:58Z`
 
-Tracking **42** upcoming events, including **4** hackathons. Times are shown in IST.
+Tracking **43** upcoming events, including **4** hackathons. Times are shown in IST.
 
 ### Today's Events
 
@@ -52,6 +52,10 @@ Tracking **42** upcoming events, including **4** hackathons. Times are shown in 
 | 09 Jan 2027, 9:00 AM - 5:00 PM IST | [Greenko Firm Power Challenge](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) | Product Engineering | Indian Institute Of Technology | **Free** | Unstop | [Register](https://unstop.com/competitions/greenko-firm-power-challenge-elan-nvision-2027-iit-hyderabad-1895324) |
 | 09 Jan 2027, 9:00 AM - 1:00 PM IST | [New TechIndia](https://luma.com/ityzvj7y) | General Tech | HUDA Techno Enclave | **Free** | Luma | [Register](https://luma.com/ityzvj7y) |
 | 09 Jan 2027, 9:30 AM - 12:30 PM IST | [DevDay: Teaching Architecture to AI Agents](https://meetup.com/devday_hyderabad/events/316015035) | Technical Workshop | Sahaj Software | **Free** | Meetup | [Register](https://meetup.com/devday_hyderabad/events/316015035) |
+| 09 Jan 2027, 10:00 AM - 4:00 PM IST | [AWS SBG MJCET Core Team Get-Together (Team Only )](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318026935) | Cloud Computing | Muffakam Jah College of Engineering and Technology | **Free** | Meetup | [Register](https://meetup.com/aws-sbg-muffakham-jah-college-of-engineering-and-tech/events/318026935) |
+| 09 Jan 2027, 10:30 AM - 1:30 PM IST | [GLOBAL STARTUPS CLUB \| STARTUP NETWORKING HYDERABAD \| 9 JANUARY 2027](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) | Startup/Networking | The Headquarters Orbit, Plot No. 30/C, Knowledge City Road, Silpa Gram Craft Village, Serilingampally, Hyderabad, Telangana 500019, India | Paid USD 8.01 | Eventbrite | [Register](https://eventbrite.com/e/global-startups-club-startup-networking-hyderabad-9-january-2027-tickets-2008141312724) |
+| 09 Jan 2027, 10:30 AM - 11:30 AM IST | [Nutanix User Group India \| Community Meetup #2](https://meetup.com/nutanix-user-group-india/events/317819102) | AI/ML | siliconops.ai | **Free** | Meetup | [Register](https://meetup.com/nutanix-user-group-india/events/317819102) |
+| 09 Jan 2027, 12:00 PM - 1:30 PM IST | [Primewise Founders Club National Networking Event- Hyderabad (Online)](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) | Startup/Networking | Online | **Free** | Meetup | [Register](https://meetup.com/primewise-founders-club-hyderabad/events/317249629) |
 
 ### Upcoming Hackathons
 
@@ -102,6 +106,7 @@ Tracking **42** upcoming events, including **4** hackathons. Times are shown in 
 | 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [Meme Mania](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) | AI/ML | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/meme-mania-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861071) |
 | 01 Feb 2027, 12:00 AM IST - 15 Feb 2027, 11:59 PM IST | [The Big Brand Theory](https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185) | General Tech | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/the-big-brand-theory-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861185) |
 | 08 Feb 2027, 12:00 AM IST - 11 Feb 2027, 11:59 PM IST | [Bulls and Bears](https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175) | Technical Workshop | National Institute of Agricultural Extension Management (MANAGE), Hyderabad | **Free** | Unstop | [Register](https://unstop.com/competitions/bulls-and-bears-unnayan27-national-institute-of-agricultural-extension-management-manage-hyderabad-1861175) |
+| 24 Feb 2027, 10:30 PM IST - 25 Feb 2027, 12:30 AM IST | [Feb 24 - Physical AI Meetup: Robotic Data Collection](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317649861) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317649861) |
 | 25 Feb 2027, 10:30 PM IST - 26 Feb 2027, 12:30 AM IST | [Feb 25 - MCP, Agents and Skills Meetup](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317571126) | AI/ML | Online | **Free** | Meetup | [Register](https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/317571126) |
 | 20 Mar 2027, 10:30 AM - 12:30 PM IST | [Ploughback Arc - After Hours](https://luma.com/t47neg0f) | Startup/Networking | WeWork Phoenix H10 - Coworking &amp; Office Space in HITEC City, Hyderabad | **Free** | Luma | [Register](https://luma.com/t47neg0f) |
 | 02 Apr 2027, 10:00 AM - 6:00 PM IST | [Leaf Tech Expo](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) | General Tech | HITEX EXHIBITION CENTER | **Free** | Eventbrite | [Register](https://eventbrite.com/e/leaf-tech-expo-tickets-1988466153794) |
@@ -111,7 +116,7 @@ Tracking **42** upcoming events, including **4** hackathons. Times are shown in 
 
 ## Event Sources
 
-Events are aggregated from **Meetup** (19), **Luma** (12), **Unstop** (8), **Eventbrite** (4).
+Events are aggregated from **Meetup** (20), **Luma** (12), **Unstop** (8), **Eventbrite** (4).
 
 Machine-readable data: [events.json](data/events.json), [events.csv](data/events.csv), [events.ics](data/events.ics), [archive.json](data/archive.json), [sources.json](data/sources.json).
 
@@ -241,4 +246,4 @@ Questions? [Open an issue](../../issues) or read the [documentation](docs/archit
 
 ---
 
-Last updated: 2027-01-02 04:05:27 UTC
+Last updated: 2027-01-02 07:20:58 UTC

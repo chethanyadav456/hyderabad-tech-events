@@ -886,6 +886,32 @@ URL:https://unstop.com/competitions/bulls-and-bears-unnayan27-national-inst
  itute-of-agricultural-extension-management-manage-hyderabad-1861175
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_15d819fce3f76b8e38fc@hyderabad-tech-events
+DTSTAMP:20270102T072159Z
+DTSTART:20270224T170000Z
+DTEND:20270224T190000Z
+SUMMARY:Feb 24 - Physical AI Meetup: Robotic Data Collection
+DESCRIPTION:Join us for the Physical AI\, ML and Computer Vision Meetup ser
+ ies focused on robotics use cases. In this session we will focus on roboti
+ c data collection.**Date\, Time and Location**Feb 24\, 20279:00 AM - 11:00
+  AM PSTOnline. **[Register for the Zoom!](https://voxel51.com/events/physi
+ cal-ai-ml-and-computer-vision-meetup-robotic-data-collection-february-24-2
+ 027)****Expanding the Domain of Robot Training Data**Teleoperated demonstr
+ ations remain the standard source of robot data\, but they are only one wa
+ y to learn how actions change the physical world. In this session\, Bernad
+ ette Bucher (University of Michigan) shows how her lab expands robot data 
+ beyond them: mostly unlabeled video anchored by a few action labels\, simu
+ lated scenes with physically grounded properties\, and the robot's own aut
+ onomous interaction\, which corrects what vision alone predicts.*About the
+  Speaker*[Bernadette Bucher](https://www.linkedin.com/in/bernadette-bucher
+ -09898536/) is an Assistant Professor of Robotics and Com https://meetup.c
+ om/hyderabad-ai-machine-learning-and-computer-vision-meetup/events/3176498
+ 61
+LOCATION:Online event
+URL:https://meetup.com/hyderabad-ai-machine-learning-and-computer-vision-me
+ etup/events/317649861
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_c87c58d748851798777c@hyderabad-tech-events
 DTSTAMP:20270101T131930Z
 DTSTART:20270225T170000Z
